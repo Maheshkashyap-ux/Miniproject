@@ -1,0 +1,5 @@
+name,root,exists,image_count,unreadable_image_count,annotation_file_count,labelled_segmentation_count,unlabelled_segmentation_count,duplicate_image_groups,possible_filename_mismatches,validation_errors,validation_warnings
+lower_limb_v3,data\raw\lower_limb_v3,True,0,0,0,0,0,0,0,0,1
+ebis,data\raw\ebis,True,0,0,0,0,0,0,0,0,1
+surgwound,data\raw\surgwound,True,0,0,0,0,0,0,0,0,1
+co2wounds,data\raw\co2wounds,True,0,0,0,0,0,0,0,0,1

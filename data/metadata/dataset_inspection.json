@@ -1,0 +1,110 @@
+[
+  {
+    "name": "lower_limb_v3",
+    "root": "data\\raw\\lower_limb_v3",
+    "exists": true,
+    "image_count": 0,
+    "unreadable_image_count": 0,
+    "unreadable_images": [],
+    "annotation_file_count": 0,
+    "annotation_formats": {},
+    "image_formats": {},
+    "dimensions": {},
+    "duplicate_image_groups": 0,
+    "duplicate_details": [],
+    "possible_filename_mismatches": [],
+    "labelled_segmentation_count": 0,
+    "unlabelled_segmentation_count": 0,
+    "class_distribution": {},
+    "notes": [
+      "Folder names are not used to infer wound categories.",
+      "Segmentation labels remain unconfirmed until an annotation adapter validates them."
+    ],
+    "validation_errors": [],
+    "validation_warnings": [
+      "Dataset contains no recognized image files"
+    ],
+    "is_valid": true
+  },
+  {
+    "name": "ebis",
+    "root": "data\\raw\\ebis",
+    "exists": true,
+    "image_count": 0,
+    "unreadable_image_count": 0,
+    "unreadable_images": [],
+    "annotation_file_count": 0,
+    "annotation_formats": {},
+    "image_formats": {},
+    "dimensions": {},
+    "duplicate_image_groups": 0,
+    "duplicate_details": [],
+    "possible_filename_mismatches": [],
+    "labelled_segmentation_count": 0,
+    "unlabelled_segmentation_count": 0,
+    "class_distribution": {},
+    "notes": [
+      "Folder names are not used to infer wound categories.",
+      "Segmentation labels remain unconfirmed until an annotation adapter validates them."
+    ],
+    "validation_errors": [],
+    "validation_warnings": [
+      "Dataset contains no recognized image files"
+    ],
+    "is_valid": true
+  },
+  {
+    "name": "surgwound",
+    "root": "data\\raw\\surgwound",
+    "exists": true,
+    "image_count": 0,
+    "unreadable_image_count": 0,
+    "unreadable_images": [],
+    "annotation_file_count": 0,
+    "annotation_formats": {},
+    "image_formats": {},
+    "dimensions": {},
+    "duplicate_image_groups": 0,
+    "duplicate_details": [],
+    "possible_filename_mismatches": [],
+    "labelled_segmentation_count": 0,
+    "unlabelled_segmentation_count": 0,
+    "class_distribution": {},
+    "notes": [
+      "Folder names are not used to infer wound categories.",
+      "Segmentation labels remain unconfirmed until an annotation adapter validates them."
+    ],
+    "validation_errors": [],
+    "validation_warnings": [
+      "Dataset contains no recognized image files"
+    ],
+    "is_valid": true
+  },
+  {
+    "name": "co2wounds",
+    "root": "data\\raw\\co2wounds",
+    "exists": true,
+    "image_count": 0,
+    "unreadable_image_count": 0,
+    "unreadable_images": [],
+    "annotation_file_count": 0,
+    "annotation_formats": {},
+    "image_formats": {},
+    "dimensions": {},
+    "duplicate_image_groups": 0,
+    "duplicate_details": [],
+    "possible_filename_mismatches": [],
+    "labelled_segmentation_count": 0,
+    "unlabelled_segmentation_count": 0,
+    "class_distribution": {},
+    "notes": [
+      "Folder names are not used to infer wound categories.",
+      "Segmentation labels remain unconfirmed until an annotation adapter validates them."
+    ],
+    "validation_errors": [],
+    "validation_warnings": [
+      "Dataset contains no recognized image files"
+    ],
+    "is_valid": true
+  }
+]

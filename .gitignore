@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+.env
+*.sqlite3
+*.db
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+models/checkpoints/*.ckpt
+models/checkpoints/*.safetensors
+
+# Medical data and derived patient content must remain local.
+data/raw/**
+data/processed/**
+data/splits/**
+data/sample/**
+reports/datasets/**
+reports/figures/**
+reports/evaluation/**
+
+.DS_Store

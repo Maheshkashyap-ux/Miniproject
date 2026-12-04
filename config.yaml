@@ -1,0 +1,31 @@
+project:
+  name: WoundTrack Edge
+  random_seed: 42
+
+datasets:
+  supported:
+    - lower_limb_v3
+    - ebis
+    - surgwound
+    - co2wounds
+  raw_root: data/raw
+  processed_root: data/processed
+  metadata_root: data/metadata
+
+preprocessing:
+  segmentation_size: [512, 512]
+  classification_size: [224, 224]
+  rgb_required: true
+  mask_interpolation: nearest
+
+training:
+  batch_size: 4
+  learning_rate: 0.0001
+  max_epochs: 100
+  early_stopping_patience: 10
+  num_workers: 0
+
+alerts:
+  watch_area_increase_percent: 15.0
+  review_area_increase_percent: 25.0
+  low_image_quality_score: 0.5

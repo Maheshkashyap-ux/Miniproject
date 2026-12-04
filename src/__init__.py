@@ -1,0 +1,1 @@
+"""WoundTrack Edge application package."""
