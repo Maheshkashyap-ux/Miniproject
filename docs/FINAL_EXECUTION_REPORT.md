@@ -38,7 +38,8 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA false.
 
 ## Git and deployment
 
-Git initialization and remote verification must complete before commit/push status can be reported.
+- Initial implementation commit: `dc735e2` (`Add dataset adapters, validation, preprocessing, reports and tests`).
+- Push status: deployment is in progress.
 
 ## Repository URL
 
