@@ -1,0 +1,4 @@
+dataset,exists,image_count,annotation_count,paired_mask_count,missing_mask_count,unreadable_image_count,issue_count
+lower_limb_v3,True,5443,2686,2686,0,0,322
+surgwound,True,5600,6,0,0,0,0
+co2wounds,True,164,328,164,0,0,0

@@ -1,0 +1,8 @@
+{
+  "rgb_conversion": "implemented",
+  "image_resize": "implemented",
+  "mask_resize": "nearest-neighbour",
+  "normalization": "implemented",
+  "training_augmentation": "implemented_with_seeds",
+  "real_dataset_records_preprocessed": 0
+}

@@ -2,53 +2,67 @@
 
 ## Project completion summary
 
-The project now contains a working dataset-inspection foundation, four adapter implementations, reusable preprocessing utilities, synthetic tests, machine-readable reports, and reproducible environment documentation. Full wound AI training was not started.
+EBIS has been removed from active scope. The project now has real three-dataset inspection, dataset-specific adapters, preprocessing utilities, fixed-seed split manifests, U-Net and ResNet forward smoke tests, SQLite patient/wound/observation records, area calculations, FastAPI endpoints, and a Streamlit foundation.
 
 ## Dataset integration status
 
-All configured roots exist but contain zero files:
-
-- lower_limb_v3: 0 images, 0 confirmed annotations.
-- ebis: 0 images, 0 confirmed annotations.
-- surgwound: 0 images, 0 parsed records.
-- co2wounds: 0 images, 0 masks.
-
-No dataset statistics beyond zero discovery counts can be reported.
+- Lower Limb V3: 2,686 wound images, 2,686 numeric-suffix wound masks, and 2,757 `Nomal/` images.
+- SurgWound: 3,435 train questions, 500 val questions, 979 test questions; 480 train reports, 69 val reports, 137 test reports.
+- CO2Wounds: 164 JPEG/PNG images, 164 masks, and 164 YOLO-style TXT label files.
+- EBIS: removed from active configuration and documentation.
 
 ## Validation and cleaning
 
-Implemented: corruption detection, channel and dimension checks, SHA-256 duplicate detection, JSON parsing, missing-image auditing, CO2 pairing, mask dimension checks, and missing/ambiguous-mask reporting.
+- Lower Limb pairing: 2,686 exact numeric-suffix pairs.
+- Lower Limb 322 masks are 224 x 224 versus 331 x 331 wound images.
+- Lower Limb wound-main duplicates: 139 SHA-256 duplicate groups with 178 extra copies.
+- Lower Limb masks are not confirmed binary.
+- SurgWound has 5,600 total JSON records with embedded base64 images and no patient/wound/observation identifiers.
+- CO2 exact stem pairing: 164 pairs.
+- CO2 has no SHA-256 duplicates in the inspected folders.
+- CO2 contains both 0/255 binary candidates and multiclass/non-binary masks.
 
-## Preprocessing status
+## Split status
 
-Implemented: RGB loading, bilinear image resize, nearest-neighbour mask resize, normalization, 2D mask validation, and seeded paired augmentation.
+- Classification: 5,265 exact-deduplicated Lower Limb records.
+- Segmentation: 52 binary-compatible CO2 records.
+- Seed: 42.
+- Train/validation/test: 70/15/15.
+- Patient-level grouping was unavailable, so image and duplicate grouping limitations are documented.
 
 ## Model readiness
 
-Blocked until actual annotations and metadata are verified. Segmentation is the only viable future task for datasets with confirmed mask pairs. Classification needs reliable labels. Longitudinal modelling needs genuine repeated patient observations and dates. Detection needs bounding-box annotations.
+- Wound-versus-healthy classification is implemented and ready for loader/training setup using Lower Limb V3.
+- CO2 binary segmentation is the only confirmed subset ready for binary-segmentation loader setup.
+- Lower Limb segmentation remains blocked until mask encoding is documented and resolved.
+- SurgWound attribute/report tasks require separate association validation and are not segmentation tasks.
+- Longitudinal GRU/LSTM training is blocked by the absence of genuine repeated wound observations.
+- No full training or clinical validation has been performed.
 
 ## Environment
 
-Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA false.
+Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 
 ## Tests
 
-- `pytest -q`: 14 passed.
-- Coverage: 62% across measured implementation modules and scripts.
+- Full suite: 27 passed.
+- Coverage: 65% across measured implementation modules and scripts.
+- U-Net and ResNet forward smoke tests passed.
+- Split, database, longitudinal, API health, and feature tests passed.
+- FastAPI live startup: `/health` returned status `ok` with both model-trained flags false.
+- Streamlit live startup: `_stcore/health` returned `ok`.
 
-## Git and deployment
+## Git and repository
 
-- Implementation commit: `dc735e2` (`Add dataset adapters, validation, preprocessing, reports and tests`).
-- Documentation commit: `89208ba` (`Record verified commit and deployment status`).
-- Deployment confirmation commit: `ca450b8` (`Confirm successful GitHub deployment`).
-- Push status: confirmed. `main` was pushed to the requested repository.
+- Repository: https://github.com/Maheshkashyap-ux/Miniproject.git
+- Initial implementation status was pushed on branch `main` before this stage.
+- This stage has not yet been committed or pushed.
 
-## Repository URL
+## Known issues
 
-https://github.com/Maheshkashyap-ux/Miniproject.git
-
-## Known issues and remaining work
-
-- Raw datasets are absent.
-- Segmentation, classification, longitudinal, API, database, dashboard, and patient modules remain future implementation work.
-- Git commit ID and push status are pending.
+- Lower Limb mask values require binary encoding validation.
+- 322 Lower Limb mask/image dimension mismatches require resize handling.
+- SurgWound embedded images require controlled decoding and storage for training.
+- CO2 TXT label class meanings require source verification.
+- No trained model checkpoint exists.
+- No webcam hardware integration or trained inference UI exists yet.

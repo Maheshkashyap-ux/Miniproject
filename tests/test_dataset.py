@@ -37,11 +37,11 @@ def test_image_dimensions_duplicates_and_formats_are_detected(tmp_path: Path):
 
 
 def test_unreadable_image_is_not_treated_as_annotation(tmp_path: Path):
-    dataset_root = tmp_path / "ebis"
+    dataset_root = tmp_path / "co2wounds"
     dataset_root.mkdir()
     (dataset_root / "broken.jpg").write_bytes(b"not an image")
 
-    summary = inspect_dataset(tmp_path, "ebis")
+    summary = inspect_dataset(tmp_path, "co2wounds")
 
     assert summary["image_count"] == 1
     assert summary["unreadable_image_count"] == 1

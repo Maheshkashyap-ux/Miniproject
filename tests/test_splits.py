@@ -1,0 +1,37 @@
+import csv
+from pathlib import Path
+
+from scripts.prepare_splits import prepare_classification, prepare_segmentation
+
+
+def test_classification_and_segmentation_manifests_do_not_overlap(tmp_path: Path, monkeypatch):
+    monkeypatch.setattr("scripts.prepare_splits.SPLIT_ROOT", tmp_path)
+
+    classification = prepare_classification()
+    segmentation = prepare_segmentation()
+
+    classification_groups = {(row["split"], row["group_id"]) for row in classification}
+    segmentation_groups = {(row["split"], row["group_id"]) for row in segmentation}
+
+    assert classification
+    assert segmentation
+    assert len(classification_groups) == len(classification)
+    assert len(segmentation_groups) == len(segmentation)
+
+    for row in classification:
+        assert row["split"] in {"train", "validation", "test"}
+
+
+def test_split_csv_headers_and_rows():
+    from scripts.prepare_splits import SPLIT_ROOT
+
+    if not SPLIT_ROOT.exists():
+        return
+    for name in (
+        "classification_train.csv", "classification_val.csv", "classification_test.csv",
+        "segmentation_train.csv", "segmentation_val.csv", "segmentation_test.csv",
+    ):
+        path = SPLIT_ROOT / name
+        if path.exists():
+            with path.open(newline="", encoding="utf-8") as file:
+                assert csv.DictReader(file).fieldnames

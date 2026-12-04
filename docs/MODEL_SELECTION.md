@@ -14,7 +14,6 @@ Full model training is blocked because no actual dataset files or validated anno
 ## Dataset-dependent conclusions
 
 - Lower Limb V3: task support is unknown until local annotations are inspected.
-- EBIS: task support is unknown until documentation and metadata are inspected.
 - SurgWound: JSON records may support language/visual QA analysis, but not segmentation unless documented image-mask data exists.
 - CO2Wounds: segmentation feasibility is determined by confirmed JPEG-to-Mask pairs and mask validity.
 

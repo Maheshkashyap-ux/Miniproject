@@ -1,0 +1,14 @@
+{
+  "full_training_recommended": false,
+  "reason": "Actual datasets and validated annotation schemas are required.",
+  "task_readiness": {
+    "segmentation": "blocked_until_valid_mask_pairs_exist",
+    "classification": "blocked_until_reliable_labels_exist",
+    "longitudinal": "blocked_until_genuine_repeated_observations_exist",
+    "object_detection": "blocked_until_bounding_boxes_exist"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0"
+  }
+}

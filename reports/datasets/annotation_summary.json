@@ -1,0 +1,20 @@
+{
+  "datasets": {
+    "lower_limb_v3": {
+      "annotation_count": 2686,
+      "paired_mask_count": 2686,
+      "missing_mask_count": 0
+    },
+    "surgwound": {
+      "annotation_count": 6,
+      "paired_mask_count": 0,
+      "missing_mask_count": 0
+    },
+    "co2wounds": {
+      "annotation_count": 328,
+      "paired_mask_count": 164,
+      "missing_mask_count": 0
+    }
+  },
+  "categories_inferred": false
+}

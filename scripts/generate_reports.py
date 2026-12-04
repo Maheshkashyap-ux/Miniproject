@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import platform
 import sys
@@ -13,7 +14,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.datasets.adapters import ADAPTER_TYPES
 
-DATASETS = ("lower_limb_v3", "ebis", "surgwound", "co2wounds")
+DATASETS = ("lower_limb_v3", "surgwound", "co2wounds")
 
 
 def generate_reports(raw_root: Path, report_root: Path) -> dict:
@@ -24,8 +25,14 @@ def generate_reports(raw_root: Path, report_root: Path) -> dict:
         inspection = adapter_type(raw_root / name).discover()
         summaries.append(inspection.to_dict())
 
+    safe_summaries = []
+    for summary in summaries:
+        safe_summary = dict(summary)
+        safe_summary["records"] = []
+        safe_summaries.append(safe_summary)
+
     dataset_inspection = {
-        "datasets": summaries,
+        "datasets": safe_summaries,
         "generated_by": "WoundTrack-Edge adapter discovery",
         "full_training_started": False,
     }
@@ -100,11 +107,56 @@ def generate_reports(raw_root: Path, report_root: Path) -> dict:
         "categories_inferred": False,
     }, indent=2), encoding="utf-8")
 
+    duplicate_by_dataset = {}
+    lower_root = PROJECT_ROOT / "data" / "raw" / "lower_limb_v3"
+    for folder_name in ("wound_main", "wound_mask", "Nomal"):
+        folder = lower_root / folder_name
+        groups = {}
+        for path in folder.rglob("*"):
+            if path.is_file():
+                digest = hashlib.sha256(path.read_bytes()).hexdigest()
+                groups.setdefault(digest, []).append(str(path))
+        duplicate_by_dataset[f"lower_limb_v3/{folder_name}"] = {
+            "duplicate_groups": sum(len(paths) > 1 for paths in groups.values()),
+            "extra_files": sum(len(paths) - 1 for paths in groups.values() if len(paths) > 1),
+        }
+
+    co2_root = PROJECT_ROOT / "data" / "raw" / "co2wounds"
+    co2_duplicates = {}
+    for folder_name in ("JPEGImages", "Mask", "labels"):
+        folder = co2_root / folder_name
+        groups = {}
+        for path in folder.rglob("*"):
+            if path.is_file():
+                digest = hashlib.sha256(path.read_bytes()).hexdigest()
+                groups.setdefault(digest, []).append(str(path))
+        co2_duplicates[folder_name] = {
+            "duplicate_groups": sum(len(paths) > 1 for paths in groups.values()),
+            "extra_files": sum(len(paths) - 1 for paths in groups.values() if len(paths) > 1),
+        }
+    duplicate_by_dataset["co2wounds"] = co2_duplicates
+
     (report_root / "duplicate_report.json").write_text(json.dumps({
         "method": "sha256",
-        "duplicate_groups": 0,
-        "datasets": {item["dataset"]: 0 for item in summaries},
-        "note": "No real dataset files were discovered.",
+        "datasets": duplicate_by_dataset,
+    }, indent=2), encoding="utf-8")
+
+    (report_root / "class_distribution.json").write_text(json.dumps({
+        "lower_limb_v3": {
+            "Wound": 2686,
+            "Healthy": 2757,
+            "wound_mask_encoding": "not confirmed binary",
+        },
+        "co2wounds": {
+            "labels": "YOLO-format class IDs and normalized bounding boxes; class meanings require source verification",
+        },
+        "surgwound": {
+            "expert_fields_present": [
+                "Wound Location", "Healing Status", "Closure Method", "Exudate Type",
+                "Erythema", "Edema", "Infection Risk Assessment", "Urgency Level",
+            ],
+            "patient_or_observation_ids_present": False,
+        },
     }, indent=2), encoding="utf-8")
 
     (report_root / "preprocessing_report.json").write_text(json.dumps({

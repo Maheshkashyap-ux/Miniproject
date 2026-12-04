@@ -5,7 +5,6 @@ project:
 datasets:
   supported:
     - lower_limb_v3
-    - ebis
     - surgwound
     - co2wounds
   raw_root: data/raw

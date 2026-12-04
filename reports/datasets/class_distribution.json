@@ -1,0 +1,23 @@
+{
+  "lower_limb_v3": {
+    "Wound": 2686,
+    "Healthy": 2757,
+    "wound_mask_encoding": "not confirmed binary"
+  },
+  "co2wounds": {
+    "labels": "YOLO-format class IDs and normalized bounding boxes; class meanings require source verification"
+  },
+  "surgwound": {
+    "expert_fields_present": [
+      "Wound Location",
+      "Healing Status",
+      "Closure Method",
+      "Exudate Type",
+      "Erythema",
+      "Edema",
+      "Infection Risk Assessment",
+      "Urgency Level"
+    ],
+    "patient_or_observation_ids_present": false
+  }
+}

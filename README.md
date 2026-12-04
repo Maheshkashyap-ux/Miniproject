@@ -22,7 +22,6 @@ pip install -r requirements.txt
 Place manually downloaded data only under:
 
 - `data/raw/lower_limb_v3/`
-- `data/raw/ebis/`
 - `data/raw/surgwound/`
 - `data/raw/co2wounds/`
 

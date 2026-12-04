@@ -3,7 +3,6 @@
 WoundTrack Edge supports raw data from four dataset folders:
 
 - `lower_limb_v3`
-- `ebis`
 - `surgwound`
 - `co2wounds`
 

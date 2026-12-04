@@ -20,7 +20,6 @@ data/raw/**
 data/processed/**
 data/splits/**
 data/sample/**
-reports/datasets/**
 reports/figures/**
 reports/evaluation/**
 

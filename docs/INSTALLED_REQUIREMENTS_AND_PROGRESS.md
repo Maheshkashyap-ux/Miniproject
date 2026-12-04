@@ -29,23 +29,22 @@ C:/Users/yogis/AppData/Local/Python/pythoncore-3.11-64/python.exe -m pip install
 
 ## Completed tasks
 
-- Existing project inspected and preserved.
-- Four raw dataset directories inventoried.
-- Dataset adapters implemented for all supported dataset names.
-- CO2 image-mask pairing implemented with exact candidate detection and dimension checks.
-- SurgWound JSON discovery, missing reference auditing, and invalid JSON handling implemented.
-- RGB loading, image/mask resizing, normalization, mask validation, and seeded paired augmentation implemented.
-- SHA-256 duplicate utility implemented.
-- Machine-readable dataset/model-readiness reports generated.
-- 14 pytest tests passed.
-- Coverage run completed: 62% overall for covered source and script modules.
-- Git ignore hardened against datasets and credentials.
+- Existing repository and Git baseline inspected and preserved.
+- EBIS removed from active configuration and inspection lists.
+- Actual Lower Limb, SurgWound, and CO2Wounds structures inspected.
+- Lower Limb numeric-suffix wound/mask pairing implemented.
+- SurgWound embedded base64 and question/report JSON handling implemented.
+- CO2 exact stem pairing and directory-aware mask discovery implemented.
+- RGB loading, mask resizing, normalization, paired augmentation, duplicate detection, split manifests, U-Net, ResNet-18, SQLite models, longitudinal area calculations, API, and Streamlit foundations implemented.
+- 27 pytest tests passed after the integration implementation; coverage reached 65%; FastAPI startup warnings were modernized.
+- FastAPI live startup and `/health` passed. Streamlit live startup and `_stcore/health` passed.
+- Fixed-seed manifests generated: 5,265 classification records and 52 binary CO2 segmentation records.
+- Git ignore protects raw datasets, processed data, environment, databases, and checkpoints.
 
 ## Outstanding tasks
 
-- No real raw dataset files were discovered.
-- Segmentation labels, category labels, patient IDs, observation dates, and CO2 pair validity remain unverified.
-- Full model training remains blocked.
-- The FastAPI, database, patient, alert, longitudinal, dashboard, and frontend workflows require implementation after dataset validation.
-- Git commits: `dc735e2`, `89208ba`, and `ca450b8`.
-- GitHub push confirmed for branch `main`.
+- Full model training and clinical validation are pending.
+- Lower Limb mask encoding requires source validation before segmentation use.
+- SurgWound is not longitudinal and has no patient/wound/observation identifiers in inspected records.
+- CO2 multiclass masks and TXT label semantics require further source validation.
+- Git commit and push remain pending for this implementation stage.

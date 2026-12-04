@@ -24,7 +24,7 @@ from src.data.dataset_validator import (
     validate_dataset_summary,
 )
 
-DATASETS = ("lower_limb_v3", "ebis", "surgwound", "co2wounds")
+DATASETS = ("lower_limb_v3", "surgwound", "co2wounds")
 
 
 def display_path(path: Path) -> str:

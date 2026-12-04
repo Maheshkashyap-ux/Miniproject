@@ -1,0 +1,31 @@
+{
+  "datasets": {
+    "lower_limb_v3": {
+      "exists": true,
+      "image_count": 5443,
+      "unreadable_image_count": 0,
+      "annotation_count": 2686,
+      "paired_mask_count": 2686,
+      "missing_mask_count": 0,
+      "issue_count": 322
+    },
+    "surgwound": {
+      "exists": true,
+      "image_count": 5600,
+      "unreadable_image_count": 0,
+      "annotation_count": 6,
+      "paired_mask_count": 0,
+      "missing_mask_count": 0,
+      "issue_count": 0
+    },
+    "co2wounds": {
+      "exists": true,
+      "image_count": 164,
+      "unreadable_image_count": 0,
+      "annotation_count": 328,
+      "paired_mask_count": 164,
+      "missing_mask_count": 0,
+      "issue_count": 0
+    }
+  }
+}

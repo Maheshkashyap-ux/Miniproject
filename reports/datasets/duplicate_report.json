@@ -1,0 +1,31 @@
+{
+  "method": "sha256",
+  "datasets": {
+    "lower_limb_v3/wound_main": {
+      "duplicate_groups": 139,
+      "extra_files": 178
+    },
+    "lower_limb_v3/wound_mask": {
+      "duplicate_groups": 0,
+      "extra_files": 0
+    },
+    "lower_limb_v3/Nomal": {
+      "duplicate_groups": 0,
+      "extra_files": 0
+    },
+    "co2wounds": {
+      "JPEGImages": {
+        "duplicate_groups": 0,
+        "extra_files": 0
+      },
+      "Mask": {
+        "duplicate_groups": 0,
+        "extra_files": 0
+      },
+      "labels": {
+        "duplicate_groups": 0,
+        "extra_files": 0
+      }
+    }
+  }
+}
