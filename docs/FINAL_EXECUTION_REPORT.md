@@ -55,8 +55,8 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 ## Git and repository
 
 - Repository: https://github.com/Maheshkashyap-ux/Miniproject.git
-- Initial implementation status was pushed on branch `main` before this stage.
-- This stage has not yet been committed or pushed.
+- Implementation commit: `7b7dcd0` (`Complete dataset integration and wound monitoring foundations`).
+- Push status: confirmed. `main` was pushed to the requested repository.
 
 ## Known issues
 
