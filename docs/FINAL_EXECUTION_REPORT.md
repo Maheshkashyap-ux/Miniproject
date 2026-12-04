@@ -38,8 +38,9 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA false.
 
 ## Git and deployment
 
-- Initial implementation commit: `dc735e2` (`Add dataset adapters, validation, preprocessing, reports and tests`).
-- Push status: deployment is in progress.
+- Implementation commit: `dc735e2` (`Add dataset adapters, validation, preprocessing, reports and tests`).
+- Documentation commit: `89208ba` (`Record verified commit and deployment status`).
+- Push status: confirmed. `main` was pushed to the requested repository.
 
 ## Repository URL
 
