@@ -47,6 +47,7 @@ def main() -> int:
     auc = roc_auc_score(labels, probabilities) if len(set(labels)) > 1 else None
     metrics = {
         "accuracy": accuracy_score(labels, predictions),
+        "macro_f1": f1_score(labels, predictions, average="macro", zero_division=0),
         "precision_per_class": precision.tolist(),
         "recall_per_class": recall.tolist(),
         "f1_per_class": f1.tolist(),

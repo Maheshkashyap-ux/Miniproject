@@ -1,0 +1,16 @@
+{
+  "task": "SurgWound Healing Status attribute",
+  "status": "MANIFEST_PREPARED",
+  "seed": 42,
+  "record_count": 686,
+  "train_count": 480,
+  "validation_count": 103,
+  "test_count": 103,
+  "label_counts": {"Healed": 406, "Not Healed": 280},
+  "embedded_image_association": true,
+  "matching_question_image_names": 686,
+  "duplicate_image_names": 0,
+  "patient_or_wound_level_split": false,
+  "segmentation": false,
+  "longitudinal": false
+}

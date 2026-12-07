@@ -1,0 +1,50 @@
+{
+  "status": "BASELINE_REEVALUATED",
+  "model": "U-Net",
+  "checkpoint": "models/segmentation/best_model.pth",
+  "checkpoint_epoch": 1,
+  "input_resolution": [128, 128],
+  "hardware": "Python 3.11.9, PyTorch 2.15.0+cpu, CUDA unavailable",
+  "split_seed": 42,
+  "test_record_count": 366,
+  "overall": {
+    "dice": 0.409050139838942,
+    "iou": 0.2854484541272398,
+    "precision": 0.3984766513066759,
+    "recall": 0.7128290926205407,
+    "sensitivity": 0.7128290926205407,
+    "specificity": 0.8863779717863541
+  },
+  "per_dataset": {
+    "lower_limb_v3": {
+      "test_record_count": 363,
+      "dice": 0.40790793426076744,
+      "iou": 0.2846053565926432,
+      "precision": 0.39849950637833653,
+      "recall": 0.7106636734239884
+    },
+    "co2wounds": {
+      "test_record_count": 3,
+      "dice": 0.5472570147980701,
+      "iou": 0.3874632558134303,
+      "precision": 0.3957111876357442,
+      "recall": 0.9748448154033887,
+      "limitation": "Only 3 test records; not robust evidence"
+    },
+    "surgwound": "NOT_EVALUATED: no genuine segmentation masks"
+  },
+  "mask_audit": {
+    "unreadable_masks": 0,
+    "empty_or_full_masks": 0,
+    "lower_limb_masks": "Threshold-derived at grayscale 127; source-binary status unconfirmed",
+    "source_confirmed_binary_co2wounds": {"train": 47, "validation": 2, "test": 3}
+  },
+  "additional_training_completed": false,
+  "improvement_targets": [
+    "Confirm Lower Limb source masks are genuinely binary",
+    "Replace one-epoch checkpoint with bounded validation-Dice-selected training",
+    "Keep nearest-neighbor masks and synchronized augmentation",
+    "Use Dice+BCE and per-pixel aggregate evaluation",
+    "Add threshold sweep only after source-confirmed masks are available"
+  ]
+}

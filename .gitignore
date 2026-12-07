@@ -7,6 +7,8 @@ htmlcov/
 .venv/
 venv/
 env/
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
 .env
 *.sqlite3
 *.db

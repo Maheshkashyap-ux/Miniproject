@@ -1,0 +1,35 @@
+{
+  "stage": 7,
+  "classification": {
+    "status": "TRAINED",
+    "validation": "VALIDATED",
+    "checkpoint": "models/classification/best_model.pth",
+    "epochs_completed": 1,
+    "independent_test_accuracy": 0.9870892018779343,
+    "clinical_validation": "PENDING"
+  },
+  "segmentation": {
+    "status": "TRAINED",
+    "validation": "VALIDATED",
+    "checkpoint": "models/segmentation/best_model.pth",
+    "epochs_completed": 1,
+    "independent_test_dice": 0.409050139838942,
+    "clinical_validation": "PENDING"
+  },
+  "surgwound": {
+    "classification_status": "PENDING",
+    "segmentation_status": "PENDING",
+    "reason": "No patient/wound/observation IDs and no segmentation masks; 686 verified Healing Status records support only a separate attribute task",
+    "integration_plan": "Decode controlled image/label associations; create fixed stratified attribute split; train separately; add per-class metrics and leakage review; do not combine with segmentation masks"
+  },
+  "backend_inference": "IMPLEMENTED",
+  "longitudinal_tracking": "PARTIALLY_IMPLEMENTED",
+  "gpu_training": "PENDING",
+  "hardware": {
+    "python": "3.11.9",
+    "pytorch": "2.15.0+cpu",
+    "cuda_available": false,
+    "device_count": 0
+  },
+  "release_status": "NOT_READY_FOR_CLINICAL_USE"
+}

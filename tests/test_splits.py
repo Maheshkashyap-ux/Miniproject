@@ -73,3 +73,25 @@ def test_split_csv_headers_and_rows():
         if path.exists():
             with path.open(newline="", encoding="utf-8") as file:
                 assert csv.DictReader(file).fieldnames
+
+
+def test_surgwound_attribute_manifest_is_complete_and_separate():
+    from scripts.prepare_splits import SPLIT_ROOT
+
+    names = (
+        "surgwound_attribute_train.csv",
+        "surgwound_attribute_val.csv",
+        "surgwound_attribute_test.csv",
+    )
+    rows = []
+    for name in names:
+        path = SPLIT_ROOT / name
+        assert path.exists()
+        with path.open("r", newline="", encoding="utf-8") as file:
+            split_rows = list(csv.DictReader(file))
+        assert split_rows
+        rows.extend(split_rows)
+        assert all(row["dataset_source"] == "surgwound" for row in split_rows)
+        assert all(row["label"] in {"Healed", "Not Healed"} for row in split_rows)
+
+    assert len(rows) == 686

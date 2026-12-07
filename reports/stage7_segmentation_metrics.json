@@ -1,0 +1,54 @@
+{
+  "status": "EVALUATED",
+  "model": "U-Net",
+  "checkpoint": "models/segmentation/best_model.pth",
+  "checkpoint_epoch": 1,
+  "checkpoint_validation_loss": 0.557610534131527,
+  "split": "independent perceptual-grouped test",
+  "split_seed": 42,
+  "test_record_count": 366,
+  "overall": {
+    "dice": 0.409050139838942,
+    "iou": 0.2854484541272398,
+    "precision": 0.3984766513066759,
+    "recall": 0.7128290926205407,
+    "sensitivity": 0.7128290926205407,
+    "specificity": 0.8863779717863541
+  },
+  "per_source": {
+    "lower_limb_v3": {
+      "test_record_count": 363,
+      "dice": 0.40790793426076744,
+      "iou": 0.2846053565926432,
+      "precision": 0.39849950637833653,
+      "recall": 0.7106636734239884,
+      "sensitivity": 0.7106636734239884,
+      "specificity": 0.8858563830277235
+    },
+    "co2wounds": {
+      "test_record_count": 3,
+      "dice": 0.5472570147980701,
+      "iou": 0.3874632558134303,
+      "precision": 0.3957111876357442,
+      "recall": 0.9748448154033887,
+      "sensitivity": 0.9748448154033887,
+      "specificity": 0.9494902115806697
+    },
+    "surgwound": "NOT_EVALUATED: no genuine segmentation masks"
+  },
+  "known_improvement_targets": [
+    "Confirm and replace Lower Limb threshold-derived masks with source-confirmed binary masks",
+    "Increase segmentation training beyond one epoch with early stopping",
+    "Use Dice+BCE loss and nearest-neighbor mask resampling already present",
+    "Use stronger CO2Wounds grouping or source isolation because its test split has only 3 records",
+    "Evaluate threshold sweep and per-pixel aggregate metrics after a longer CPU-bounded training run",
+    "Keep geometric image/mask transformations identical during augmentation"
+  ],
+  "limitations": [
+    "Metrics are per-record averages",
+    "CO2Wounds has a 3-record test subset",
+    "Lower Limb masks use grayscale threshold 127",
+    "Checkpoint completed only one epoch",
+    "No clinical validation performed"
+  ]
+}

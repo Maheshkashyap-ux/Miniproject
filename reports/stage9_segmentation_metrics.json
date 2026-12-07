@@ -1,0 +1,61 @@
+{
+  "baseline": {
+    "checkpoint": "models/segmentation/best_model.pth",
+    "epoch": 1,
+    "test_record_count": 366,
+    "per_record": {
+      "dice": 0.409050139838942,
+      "iou": 0.2854484541272398,
+      "precision": 0.3984766513066759,
+      "recall": 0.7128290926205407,
+      "sensitivity": 0.7128290926205407,
+      "specificity": 0.8863779717863541
+    },
+    "pixel_aggregate": {
+      "dice": 0.45699196481929893,
+      "iou": 0.29616953016438663,
+      "precision": 0.37470134568373703,
+      "recall": 0.5855992569283076
+    },
+    "per_dataset": {
+      "lower_limb_v3": {"test_record_count": 363, "dice": 0.40790793426076744, "iou": 0.2846053565926432},
+      "co2wounds": {"test_record_count": 3, "dice": 0.5472570147980701, "iou": 0.3874632558134303}
+    }
+  },
+  "stage9_candidate": {
+    "checkpoint": "models/segmentation/stage9/best_model.pth",
+    "training_type": "CPU continuation from existing checkpoint",
+    "epochs_added": 5,
+    "input_resolution": [128, 128],
+    "test_record_count": 366,
+    "per_record": {
+      "dice": 0.49036448864099036,
+      "iou": 0.3536579797624056,
+      "precision": 0.5069800838821624,
+      "recall": 0.6854309258660398,
+      "sensitivity": 0.6854309258660398,
+      "specificity": 0.9428100581647906
+    },
+    "pixel_aggregate": {
+      "dice": 0.5353230949759762,
+      "iou": 0.3654888618369005,
+      "precision": 0.525411661588743,
+      "recall": 0.5456156591811384
+    },
+    "per_dataset": {
+      "lower_limb_v3": {"test_record_count": 363, "dice": 0.49089709337729764, "iou": 0.35425467043355896},
+      "co2wounds": {"test_record_count": 3, "dice": 0.42591931554779655, "iou": 0.28145840855285426}
+    }
+  },
+  "dice_improvement_over_baseline": 0.08131434880204836,
+  "target_dice_range": [0.90, 0.95],
+  "target_reached": false,
+  "independent_test_used_for_model_selection": false,
+  "surgwound_segmentation": "NOT_TRAINED: no genuine masks",
+  "limitations": [
+    "Lower Limb masks remain threshold-derived",
+    "CO2Wounds test subset has only 3 records",
+    "One small candidate run does not establish clinical generalization",
+    "Candidate checkpoint is isolated and is not promoted as a baseline checkpoint"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "BASELINE_REEVALUATED",
+  "model": "ResNet-18",
+  "task": "Wound versus Healthy",
+  "checkpoint": "models/classification/best_model.pth",
+  "checkpoint_epoch": 1,
+  "input_resolution": [224, 224],
+  "hardware": "Python 3.11.9, PyTorch 2.15.0+cpu, CUDA unavailable",
+  "split_seed": 42,
+  "test_record_count": 852,
+  "accuracy": 0.9870892018779343,
+  "macro_f1": 0.9869051827364144,
+  "precision_per_class": [0.9853556485355649, 0.9893048128342246],
+  "recall_per_class": [0.991578947368421, 0.9814323607427056],
+  "f1_per_class": [0.9884575026232949, 0.9853528628495339],
+  "support_per_class": [475, 377],
+  "class_order": ["Healthy", "Wound"],
+  "confusion_matrix": [[471, 4], [7, 370]],
+  "roc_auc": 0.9972916375820188,
+  "test_evaluated_once": true,
+  "additional_training_completed": false,
+  "per_dataset": {
+    "lower_limb_v3": {"test_record_count": 852, "accuracy": 0.9870892018779343},
+    "co2wounds": "NOT_SUPPORTED_BY_GENUINE_CLASSIFICATION_LABELS",
+    "surgwound": "SEPARATE_HEALING_STATUS_ATTRIBUTE_TASK_ONLY"
+  },
+  "leakage": {
+    "method": "SHA-256 exact deduplication plus 8x8 dHash perceptual grouping",
+    "cross_split_overlap": 0,
+    "patient_level_proved": false,
+    "wound_level_proved": false
+  },
+  "limitations": [
+    "Baseline checkpoint completed one epoch",
+    "Patient/wound identifiers unavailable",
+    "No clinical validation"
+  ]
+}

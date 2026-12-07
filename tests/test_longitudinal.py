@@ -18,3 +18,10 @@ def test_consecutive_and_baseline_changes():
 def test_zero_baseline_is_rejected():
     with pytest.raises(ValueError):
         calculate_area_reduction(0, 100)
+
+
+def test_zero_previous_area_has_no_consecutive_percentage():
+    changes = calculate_observation_changes([1000, 0, 650])
+
+    assert changes[1]["consecutive_change_percent"] == pytest.approx(100.0)
+    assert changes[2]["consecutive_change_percent"] is None

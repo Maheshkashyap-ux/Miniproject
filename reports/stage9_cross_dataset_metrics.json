@@ -1,0 +1,20 @@
+{
+  "classification": {
+    "lower_limb_v3": {"independent_test_record_count": 852, "accuracy": 0.9870892018779343, "macro_f1": 0.9869051827364144},
+    "co2wounds": "NOT_APPLICABLE_NO_GENUINE_CLASSIFICATION_LABELS",
+    "surgwound": "SEPARATE_HEALING_STATUS_ATTRIBUTE_TASK_ONLY"
+  },
+  "segmentation": {
+    "lower_limb_v3": {"independent_test_record_count": 363, "baseline_dice": 0.40790793426076744, "stage9_candidate_dice": 0.49089709337729764},
+    "co2wounds": {"independent_test_record_count": 3, "baseline_dice": 0.5472570147980701, "stage9_candidate_dice": 0.42591931554779655, "robustness": "NOT_ROBUST"},
+    "combined": {"independent_test_record_count": 366, "baseline_dice": 0.409050139838942, "stage9_candidate_dice": 0.49036448864099036}
+  },
+  "inference_compatibility": {
+    "status": "VERIFIED",
+    "lower_limb_v3": "Actual checkpoint service processed a wound-main JPEG",
+    "co2wounds": "Actual checkpoint service processed a JPEGImages JPEG",
+    "surgwound": "Actual checkpoint service processed a decoded Healing Status embedded JPEG",
+    "dataset_selection_required": false
+  },
+  "domain_shift": "Not measured with sufficient independent cross-dataset support; three CO2 test records are insufficient"
+}

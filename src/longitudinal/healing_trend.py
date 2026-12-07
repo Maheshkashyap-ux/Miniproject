@@ -31,7 +31,10 @@ def calculate_observation_changes(areas: list[float]) -> list[dict]:
     changes = []
     for index, area in enumerate(areas):
         consecutive_change = None if index == 0 else area - areas[index - 1]
-        consecutive_percent = None if index == 0 else ((areas[index - 1] - area) / areas[index - 1]) * 100.0
+        if index == 0 or areas[index - 1] <= 0:
+            consecutive_percent = None
+        else:
+            consecutive_percent = ((areas[index - 1] - area) / areas[index - 1]) * 100.0
         changes.append({
             "observation_index": index,
             "area_pixels": area,

@@ -1,0 +1,40 @@
+{
+  "hardware": {
+    "python": "3.11.9",
+    "pytorch": "2.15.0+cpu",
+    "cuda_available": false,
+    "device_count": 0
+  },
+  "segmentation_runs": [
+    {
+      "candidate": "models/segmentation/stage8/best_model.pth",
+      "start_checkpoint": "models/segmentation/best_model.pth",
+      "epochs_added": 2,
+      "learning_rate": 0.0001,
+      "batch_size": 8,
+      "resolution": 128,
+      "seed": 42,
+      "validation_dice_last_epoch": 0.06473503778341157,
+      "independent_test_dice": 0.4880881233445173,
+      "status": "IMPROVED_OVER_BASELINE"
+    },
+    {
+      "candidate": "models/segmentation/stage9/best_model.pth",
+      "start_checkpoint": "models/segmentation/stage9/best_model.pth",
+      "epochs_added": 3,
+      "learning_rate": 0.00001,
+      "batch_size": 8,
+      "resolution": 128,
+      "seed": 42,
+      "validation_dice_last_epoch": 0.06502641851159087,
+      "independent_test_dice": 0.49036448864099036,
+      "status": "SMALL_ADDITIONAL_IMPROVEMENT"
+    }
+  ],
+  "classification": {
+    "additional_training_started": false,
+    "baseline_checkpoint": "models/classification/best_model.pth"
+  },
+  "baseline_checkpoints_preserved": true,
+  "test_set_used_for_training_or_model_selection": false
+}

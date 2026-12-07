@@ -1,0 +1,111 @@
+{
+  "stage": 7,
+  "status": "AUDITED",
+  "generated_from": [
+    "reports/stage6_final_dataset_audit.json",
+    "reports/model_validation_report.md",
+    "scripts/prepare_splits.py",
+    "src/datasets/adapters.py"
+  ],
+  "split_seed": 42,
+  "dataset_sources": {
+    "lower_limb_v3": {
+      "wound_images": 2686,
+      "wound_masks": 2686,
+      "healthy_images": 2757,
+      "paired_numeric_suffix_masks": 2686,
+      "exact_deduplicated_pairs": 2508,
+      "classification_supported": true,
+      "segmentation_supported": true,
+      "known_limitations": [
+        "322 wound images have dimensions different from their masks",
+        "Masks are thresholded at grayscale 127 for binary-compatible segmentation",
+        "Source mask binary format is not fully confirmed"
+      ]
+    },
+    "co2wounds": {
+      "images": 164,
+      "masks": 164,
+      "yolo_label_files": 164,
+      "confirmed_binary_masks": 52,
+      "multiclass_or_non_binary_masks_excluded": 112,
+      "classification_supported": false,
+      "segmentation_supported": true,
+      "known_limitations": [
+        "YOLO label class meanings require source verification",
+        "The grouped test split contains only 3 CO2Wounds records"
+      ]
+    },
+    "surgwound": {
+      "json_records": 5600,
+      "question_records": {
+        "train": 3435,
+        "validation": 500,
+        "test": 979
+      },
+      "report_records": {
+        "train": 480,
+        "validation": 69,
+        "test": 137
+      },
+      "valid_decoded_images": 5600,
+      "healing_status_records": 686,
+      "segmentation_supported": false,
+      "structured_attribute_support": "Requires separate verified label association",
+      "known_limitations": [
+        "No patient, wound, or observation identifiers were found",
+        "No genuine segmentation masks were found",
+        "No established longitudinal repeated-wound observations were found"
+      ]
+    }
+  },
+  "classification_split": {
+    "method": "SHA-256 exact deduplication plus 8x8 dHash perceptual grouping",
+    "seed": 42,
+    "train_records": 3448,
+    "validation_records": 965,
+    "test_records": 852,
+    "cross_split_near_duplicate_overlap": 0,
+    "patient_level_grouping": false,
+    "wound_level_grouping": false,
+    "limitation": "Patient and wound identifiers are unavailable, so this is not patient-independent or wound-independent validation"
+  },
+  "segmentation_split": {
+    "method": "SHA-256 exact deduplication plus 8x8 dHash perceptual grouping",
+    "seed": 42,
+    "train_records": 1839,
+    "validation_records": 355,
+    "test_records": 366,
+    "lower_limb_test_records": 363,
+    "co2wounds_test_records": 3,
+    "cross_split_near_duplicate_overlap": 0,
+    "patient_level_grouping": false,
+    "wound_level_grouping": false,
+    "limitation": "Patient and wound identifiers are unavailable, so this is not patient-independent or wound-independent validation"
+  },
+  "hardware": {
+    "python_version": "3.11.9",
+    "pytorch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0
+  },
+  "checkpoints_present": {
+    "classification": [
+      "models/classification/best_model.pth",
+      "models/classification/final_model.pth"
+    ],
+    "segmentation": [
+      "models/segmentation/best_model.pth",
+      "models/segmentation/final_model.pth"
+    ]
+  },
+  "status_labels": {
+    "dataset_verification": "IMPLEMENTED",
+    "dataset_compatibility_report": "IMPLEMENTED",
+    "leakage_audit": "PARTIALLY IMPLEMENTED",
+    "classification_training": "TRAINED",
+    "segmentation_training": "TRAINED",
+    "gpu_training": "PENDING",
+    "clinical_validation": "PENDING"
+  }
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import shutil
 import sys
 from pathlib import Path
 
@@ -39,6 +40,8 @@ def main() -> int:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--pretrained", action="store_true")
     parser.add_argument("--patience", type=int, default=10)
+    parser.add_argument("--allow-overwrite", action="store_true", help="Allow replacing existing best/final checkpoints")
+    parser.add_argument("--resume-from", type=Path, default=None, help="Optional checkpoint to resume model weights from")
     args = parser.parse_args()
 
     seed_everything(args.seed)
@@ -53,16 +56,31 @@ def main() -> int:
     weights = torch.tensor([len(train_labels) / (2 * max(count, 1)) for count in counts], dtype=torch.float32, device=device)
 
     model = WoundClassifier(num_classes=2, pretrained=args.pretrained).to(device)
+    if args.resume_from is not None:
+        if not args.resume_from.exists():
+            raise FileNotFoundError(f"Resume checkpoint not found: {args.resume_from}")
+        resume_payload = torch.load(args.resume_from, map_location=device)
+        model.load_state_dict(resume_payload["model_state"])
     criterion = nn.CrossEntropyLoss(weight=weights)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.learning_rate, weight_decay=1e-4)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)
 
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
     MODEL_ROOT.mkdir(parents=True, exist_ok=True)
+    if not args.allow_overwrite:
+        for checkpoint_name in ("best_model.pth", "final_model.pth"):
+            checkpoint_path = MODEL_ROOT / checkpoint_name
+            if checkpoint_path.exists():
+                backup_path = MODEL_ROOT / f"baseline_{checkpoint_name}"
+                if not backup_path.exists():
+                    shutil.copy2(checkpoint_path, backup_path)
+        print("Existing checkpoints preserved; Stage 8 training uses validation artifacts and will not replace baseline files")
     history = {"train_loss": [], "val_loss": [], "train_accuracy": [], "val_accuracy": []}
     best_val_loss = float("inf")
     epochs_without_improvement = 0
-    best_path = MODEL_ROOT / "best_model.pth"
+    candidate_root = MODEL_ROOT / "stage8"
+    candidate_root.mkdir(parents=True, exist_ok=True)
+    best_path = (candidate_root / "best_model.pth") if not args.allow_overwrite else (MODEL_ROOT / "best_model.pth")
 
     for epoch in range(args.epochs):
         model.train()
@@ -120,7 +138,9 @@ def main() -> int:
             print(f"Early stopping at epoch {epoch + 1}")
             break
 
-    final_path = MODEL_ROOT / "final_model.pth"
+    candidate_root = MODEL_ROOT / "stage8"
+    candidate_root.mkdir(parents=True, exist_ok=True)
+    final_path = (candidate_root / "final_model.pth") if not args.allow_overwrite else (MODEL_ROOT / "final_model.pth")
     torch.save({"model_state": model.state_dict(), "history": history}, final_path)
     (OUTPUT_ROOT / "training_history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))

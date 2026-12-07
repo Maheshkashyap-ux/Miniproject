@@ -1,5 +1,6 @@
 {
   "test_record_count": 366,
+  "threshold": 0.5,
   "overall": {
     "dice": 0.409050139838942,
     "iou": 0.2854484541272398,
@@ -8,22 +9,38 @@
     "sensitivity": 0.7128290926205407,
     "specificity": 0.8863779717863541
   },
+  "pixel_aggregate": {
+    "dice": 0.45699196481929893,
+    "iou": 0.29616953016438663,
+    "precision": 0.37470134568373703,
+    "recall": 0.5855992569283076
+  },
   "by_source": {
     "lower_limb_v3": {
+      "test_record_count": 363,
       "dice": 0.40790793426076744,
       "iou": 0.2846053565926432,
       "precision": 0.39849950637833653,
       "recall": 0.7106636734239884,
       "sensitivity": 0.7106636734239884,
-      "specificity": 0.8858563830277235
+      "specificity": 0.8858563830277235,
+      "pixel_dice": 0.4565258382734508,
+      "pixel_iou": 0.2957780891925124,
+      "pixel_precision": 0.3745031450432887,
+      "pixel_recall": 0.5845531254040875
     },
     "co2wounds": {
+      "test_record_count": 3,
       "dice": 0.5472570147980701,
       "iou": 0.3874632558134303,
       "precision": 0.3957111876357442,
       "recall": 0.9748448154033887,
       "sensitivity": 0.9748448154033887,
-      "specificity": 0.9494902115806697
+      "specificity": 0.9494902115806697,
+      "pixel_dice": 0.5855704698056112,
+      "pixel_iou": 0.413997627534662,
+      "pixel_precision": 0.42282529683976683,
+      "pixel_recall": 0.9519912711428264
     }
   }
 }
