@@ -49,5 +49,6 @@ C:/Users/yogis/AppData/Local/Python/pythoncore-3.11-64/python.exe -m pip install
 - Lower Limb mask encoding requires source validation before segmentation use.
 - SurgWound is not longitudinal and has no patient/wound/observation identifiers in inspected records.
 - CO2 multiclass masks and TXT label semantics require further source validation.
-- Git commit and push status for Stage 3 are pending final verification.
+- Git Stage 3 commit: `85bd8f7`.
+- GitHub push status: confirmed for branch `main`.
 - GitHub push status: confirmed for branch `main`.
