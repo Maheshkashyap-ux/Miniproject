@@ -23,7 +23,7 @@ class WoundAssessmentService:
     ):
         self.device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
         self.classifier = WoundClassifier(num_classes=2, pretrained=False).to(self.device)
-        self.segmenter = UNet(in_channels=3, out_channels=1, base_channels=16).to(self.device)
+        self.segmenter = UNet(in_channels=3, out_channels=1, base_channels=8).to(self.device)
 
         self.classifier_loaded = False
         self.segmenter_loaded = False
@@ -61,6 +61,8 @@ class WoundAssessmentService:
             "assessment_timestamp": datetime.now().isoformat(),
             "image_quality_status": "acceptable" if min(width, height) >= 128 else "low_resolution",
             "model_version": "resnet18-stage3-cpu-epoch1" if self.classifier_loaded else "classification-checkpoint-unavailable",
+            "classification_model_version": "resnet18-stage3-cpu-epoch1" if self.classifier_loaded else None,
+            "segmentation_model_version": "unet-stage5-cpu-epoch1" if self.segmenter_loaded else None,
             "wound_presence_prediction": None,
             "classification_confidence": None,
             "segmentation_mask": None,
@@ -85,7 +87,7 @@ class WoundAssessmentService:
         if not self.segmenter_loaded:
             result["warnings"].append("Segmentation checkpoint unavailable; no mask returned")
         else:
-            resized = rgb.resize((256, 256), Image.Resampling.BILINEAR)
+            resized = rgb.resize((128, 128), Image.Resampling.BILINEAR)
             array = np.asarray(resized, dtype=np.float32) / 255.0
             tensor = torch.from_numpy(array).permute(2, 0, 1).unsqueeze(0).to(self.device)
             with torch.no_grad():

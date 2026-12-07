@@ -16,9 +16,9 @@ Lower Limb exact-deduplicated classification manifests contain 5,265 records. Th
 ## Model status
 
 - ResNet-18 classification checkpoint loaded successfully on CPU.
-- Independent test accuracy: 98.1013%.
-- ROC-AUC: 0.9966799341.
-- Segmentation checkpoint unavailable; Dice and IoU remain pending.
+- Legacy 790-record independent test accuracy: 98.1013%; superseded for audit purposes by the perceptual-grouped 852-record result.
+- Corrected test accuracy: 98.70892018779343%; ROC-AUC: 0.9972916375820188.
+- U-Net segmentation checkpoint available and evaluated; overall Dice 0.409050139838942 and IoU 0.2854484541272398.
 - No model claims infection, healing stage, or clinical diagnosis.
 
 ## Application status
@@ -31,7 +31,7 @@ Lower Limb exact-deduplicated classification manifests contain 5,265 records. Th
 
 ## Verification status
 
-- Existing tests remained passing after focused Stage 4 changes: 38 tests passed.
+- Stage 5 suite: 41 tests passed.
 - Live API health and metrics endpoints were verified.
 - Live database dashboard summary returned actual zero counts before demonstration records were created.
 - Streamlit startup requires a final dedicated health probe.
@@ -43,7 +43,7 @@ Lower Limb exact-deduplicated classification manifests contain 5,265 records. Th
 
 ## Remaining limitations
 
-- Segmentation checkpoint training did not complete in CPU-only hardware.
+- Segmentation was trained for one CPU epoch at 128x128 resolution; it requires stronger hardware and more epochs for practical performance.
 - No independent clinical validation was performed.
 - Physical area in cm² is not calculated without calibration.
 - SurgWound is retained as an attribute/report dataset only because its verified longitudinal and segmentation usability is not established.

@@ -31,8 +31,10 @@ class ClassificationDataset(Dataset):
 
 
 class SegmentationDataset(Dataset):
-    def __init__(self, manifest_path: str | Path, image_size: int = 256):
+    def __init__(self, manifest_path: str | Path, image_size: int = 256, augment: bool = False, seed: int = 42):
         self.image_size = image_size
+        self.augment = augment
+        self.rng = np.random.default_rng(seed)
         with Path(manifest_path).open("r", newline="", encoding="utf-8") as file:
             self.records = list(csv.DictReader(file))
 
@@ -53,7 +55,23 @@ class SegmentationDataset(Dataset):
         else:
             mask_array = (mask_array >= 127).astype(np.uint8)
 
-        image_array = np.asarray(image, dtype=np.float32) / 255.0
+        if self.augment:
+            if self.rng.random() < 0.5:
+                mask_array = np.flip(mask_array, axis=1).copy()
+                image_array = np.asarray(image, dtype=np.float32)
+                image_array = np.flip(image_array, axis=1).copy()
+            else:
+                image_array = np.asarray(image, dtype=np.float32)
+            if self.rng.random() < 0.5:
+                mask_array = np.flip(mask_array, axis=0).copy()
+                image_array = np.flip(image_array, axis=0).copy()
+            if self.rng.random() < 0.25:
+                factor = float(self.rng.uniform(0.85, 1.15))
+                image_array = np.clip(image_array * factor, 0, 255)
+        else:
+            image_array = np.asarray(image, dtype=np.float32)
+
+        image_array = image_array / 255.0
         image_tensor = torch.from_numpy(image_array).permute(2, 0, 1)
         mask_tensor = torch.from_numpy(mask_array).unsqueeze(0).float()
         return image_tensor, mask_tensor, record["dataset_source"]

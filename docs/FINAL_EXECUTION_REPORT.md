@@ -55,25 +55,28 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 ### Classification
 
 - Architecture: ResNet-18, pretrained weights disabled for the actual CPU run.
-- Untouched test records: 790.
+- Perceptual-grouped untouched test records: 852.
 - Completed epochs: 1.
-- Test accuracy: 98.1013%.
-- Healthy precision/recall/F1: 97.2772% / 98.9924% / 98.1273%.
-- Wound precision/recall/F1: 98.9637% / 97.2010% / 98.0745%.
-- ROC-AUC: 0.9966799341.
-- Confusion matrix: [[393, 4], [11, 382]].
+- Test accuracy: 98.70892018779343%.
+- Healthy precision/recall/F1: 98.53556485355649% / 99.1578947368421% / 98.84575026232949%.
+- Wound precision/recall/F1: 98.93048128342246% / 98.14323607427056% / 98.53528628495339%.
+- ROC-AUC: 0.9972916375820188.
+- Confusion matrix: [[471, 4], [7, 370]].
 - Checkpoints: `models/classification/best_model.pth` and `models/classification/final_model.pth`.
 - Metrics: `reports/model_evaluation/classification_test_metrics.json`.
 
 ### Segmentation
 
-- No segmentation checkpoint or test metric was produced.
-- A one-epoch CPU run was attempted and stopped because it did not complete within the practical run window.
-- Segmentation remains blocked until a CUDA-capable environment or substantially faster CPU is available.
+- U-Net completed one CPU epoch at 128 x 128 resolution.
+- Best checkpoint validation loss: 0.557610534131527.
+- Untouched test records: 366.
+- Overall Dice/IoU: 0.409050139838942 / 0.2854484541272398.
+- Lower Limb Dice/IoU: 0.40790793426076744 / 0.2846053565926432.
+- CO2Wounds Dice/IoU: 0.5472570147980701 / 0.3874632558134303.
 
 ## Tests
 
-- Full suite: 38 passed.
+- Full suite: 41 passed.
 - Training smoke test: U-Net and ResNet forward/loss/checkpoint paths passed.
 - Coverage: 65% across measured implementation modules and scripts.
 - U-Net and ResNet forward smoke tests passed.
@@ -96,5 +99,5 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 - 322 Lower Limb mask/image dimension mismatches require resize handling.
 - SurgWound embedded images require controlled decoding and storage for training.
 - CO2 TXT label class meanings require source verification.
-- A trained ResNet-18 classification checkpoint exists locally; no segmentation checkpoint was produced.
+- Trained ResNet-18 and U-Net best/final checkpoints exist locally; neither has clinical validation.
 - No webcam hardware integration or trained inference UI exists yet.

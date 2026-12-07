@@ -15,8 +15,8 @@ def test_classification_and_segmentation_manifests_do_not_overlap(tmp_path: Path
 
     assert classification
     assert segmentation
-    assert len(classification_groups) == len(classification)
-    assert len(segmentation_groups) == len(segmentation)
+    assert len(classification_groups) <= len(classification)
+    assert len(segmentation_groups) <= len(segmentation)
 
     for row in classification:
         assert row["split"] in {"train", "validation", "test"}

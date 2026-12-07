@@ -1,0 +1,17 @@
+{
+  "status": "evaluated",
+  "model": "ResNet-18",
+  "checkpoint": "models/classification/best_model.pth",
+  "completed_epochs": 1,
+  "test_record_count": 852,
+  "split_seed": 42,
+  "hardware": "CPU only",
+  "accuracy": 0.9870892018779343,
+  "precision_per_class": [0.9853556485355649, 0.9893048128342246],
+  "recall_per_class": [0.991578947368421, 0.9814323607427056],
+  "f1_per_class": [0.9884575026232949, 0.9853528628495339],
+  "support_per_class": [475, 377],
+  "confusion_matrix": [[471, 4], [7, 370]],
+  "roc_auc": 0.9972916375820188,
+  "clinical_validation_status": "not_performed"
+}

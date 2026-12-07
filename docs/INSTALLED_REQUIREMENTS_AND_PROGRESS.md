@@ -36,12 +36,13 @@ C:/Users/yogis/AppData/Local/Python/pythoncore-3.11-64/python.exe -m pip install
 - SurgWound embedded base64 and question/report JSON handling implemented.
 - CO2 exact stem pairing and directory-aware mask discovery implemented.
 - RGB loading, mask resizing, normalization, paired augmentation, duplicate detection, split manifests, U-Net, ResNet-18, SQLite models, longitudinal area calculations, API, and Streamlit foundations implemented.
-- 38 pytest tests passed after Stage 4 implementation; the HTTPX/FastAPI warning remains informational.
+- 41 pytest tests passed after Stage 5 implementation; the HTTPX/FastAPI warning remains informational.
 - ReportLab 5.1.3 is installed for downloadable PDF reports.
 - FastAPI live startup and `/health` passed. Streamlit live startup and `_stcore/health` passed.
-- Fixed-seed manifests generated: 5,265 classification records and 2,560 binary segmentation records (2,508 Lower Limb plus 52 CO2).
-- Actual ResNet-18 one-epoch test accuracy: 98.1013% on 790 untouched test records.
-- Segmentation training infrastructure and checkpoint logic completed; no segmentation checkpoint was produced on CPU.
+- Perceptual-grouped fixed-seed manifests generated: 5,265 classification records and 2,560 binary segmentation records (2,508 Lower Limb plus 52 CO2).
+- ResNet-18 corrected-split test accuracy: 98.70892018779343% on 852 untouched test records.
+- U-Net completed one CPU epoch and produced best/final segmentation checkpoints.
+- Segmentation test Dice: 0.409050139838942 overall; Lower Limb 0.40790793426076744; CO2Wounds 0.5472570147980701.
 - Git ignore protects raw datasets, processed data, environment, databases, and checkpoints.
 
 ## Outstanding tasks

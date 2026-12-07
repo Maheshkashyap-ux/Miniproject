@@ -9,7 +9,7 @@ def test_health_and_disclaimer_state():
 
     assert response.status_code == 200
     assert response.json()["status"] == "ok"
-    assert response.json()["segmentation_model_trained"] is False
+    assert response.json()["segmentation_model_trained"] is True
 
 
 def test_assessment_upload_rejects_unsupported_format():

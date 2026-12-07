@@ -10,12 +10,12 @@
 - Implemented Dice-BCE loss and segmentation metrics.
 - Implemented classification and segmentation training scripts.
 - Implemented test-set evaluation scripts.
-- Completed one ResNet-18 CPU training epoch and evaluated it on 790 untouched test images.
+- Completed one legacy ResNet-18 CPU training epoch on 790 old-split test images; Stage 5 subsequently audited it on a corrected 852-record perceptual-grouped test split.
 - Implemented inference service and upload API foundations.
 
 ## Blocked or incomplete
 
-- Segmentation checkpoint and test metrics remain pending; the one-epoch CPU attempt did not complete within the bounded run window.
+- Stage 5 completed one 128x128 CPU U-Net epoch and produced best/final checkpoints and test metrics.
 - The Lower Limb mask threshold is 127 and remains a documented preprocessing convention, not a source-provided binary annotation specification.
 - Full longitudinal repeated-observation training is unavailable because no genuine longitudinal dataset was found.
 - No clinical validation or webcam hardware integration is claimed.

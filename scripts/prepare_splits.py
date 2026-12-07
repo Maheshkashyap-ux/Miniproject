@@ -20,6 +20,77 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def dhash(path: Path, hash_size: int = 8) -> int:
+    image = Image.open(path).convert("L").resize((hash_size + 1, hash_size), Image.Resampling.BILINEAR)
+    pixels = list(image.get_flattened_data())
+    value = 0
+    for row in range(hash_size):
+        offset = row * (hash_size + 1)
+        for column in range(hash_size):
+            if pixels[offset + column] > pixels[offset + column + 1]:
+                value |= 1 << (row * hash_size + column)
+    return value
+
+
+def hamming(left: int, right: int) -> int:
+    return (left ^ right).bit_count()
+
+
+def assign_perceptual_groups(records: list[dict], threshold: int = 5) -> list[dict]:
+    parent = list(range(len(records)))
+
+    def find(index: int) -> int:
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def union(left: int, right: int) -> None:
+        left_root = find(left)
+        right_root = find(right)
+        if left_root != right_root:
+            parent[right_root] = left_root
+
+    hashes = [dhash(Path(record["image_path"])) for record in records]
+    for left in range(len(records)):
+        for right in range(left + 1, len(records)):
+            if hamming(hashes[left], hashes[right]) <= threshold:
+                union(left, right)
+
+    group_roots = {}
+    for index, record in enumerate(records):
+        root = find(index)
+        group_roots.setdefault(root, f"dh-{root:08x}")
+        record["group_id"] = group_roots[root]
+    return records
+
+
+def assign_grouped_split(records: list[dict], seed: int = SEED) -> None:
+    assign_perceptual_groups(records)
+    grouped_indices = {}
+    for index, record in enumerate(records):
+        grouped_indices.setdefault(record["group_id"], []).append(index)
+
+    group_keys = sorted(grouped_indices)
+    random.Random(seed).shuffle(group_keys)
+    train_end = int(len(group_keys) * 0.70)
+    val_end = int(len(group_keys) * 0.85)
+
+    assignment = {}
+    for group_key in group_keys[:train_end]:
+        for index in grouped_indices[group_key]:
+            assignment[index] = "train"
+    for group_key in group_keys[train_end:val_end]:
+        for index in grouped_indices[group_key]:
+            assignment[index] = "validation"
+    for group_key in group_keys[val_end:]:
+        for index in grouped_indices[group_key]:
+            assignment[index] = "test"
+
+    for index, record in enumerate(records):
+        record["split"] = assignment[index]
+
+
 def split_indices(count: int, seed: int = SEED) -> dict[int, str]:
     indices = list(range(count))
     random.Random(seed).shuffle(indices)
@@ -64,9 +135,7 @@ def prepare_classification() -> list[dict]:
                 "group_id": digest,
             })
 
-    assignment = split_indices(len(records))
-    for index, record in enumerate(records):
-        record["split"] = assignment[index]
+    assign_grouped_split(records)
 
     for split in ("train", "validation", "test"):
         split_rows = [row for row in records if row["split"] == split]
@@ -135,9 +204,7 @@ def prepare_segmentation() -> list[dict]:
             "mask_conversion": "confirmed_binary",
         })
 
-    assignment = split_indices(len(records))
-    for index, record in enumerate(records):
-        record["split"] = assignment[index]
+    assign_grouped_split(records)
 
     for split in ("train", "validation", "test"):
         split_rows = [row for row in records if row["split"] == split]

@@ -210,7 +210,9 @@ def model_metrics() -> dict:
     if not metrics_path.exists():
         return {"classification": {"status": "Independent evaluation pending"}, "segmentation": {"status": "Segmentation evaluation pending"}}
     metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
-    return {"classification": metrics, "segmentation": {"status": "Segmentation evaluation pending"}, "clinical_validation_status": "Independent clinical validation not performed"}
+    segmentation_path = PROJECT_ROOT / "reports/segmentation_metrics.json"
+    segmentation = json.loads(segmentation_path.read_text(encoding="utf-8")) if segmentation_path.exists() else {"status": "Segmentation evaluation pending"}
+    return {"classification": metrics, "segmentation": segmentation, "clinical_validation_status": "Independent clinical validation not performed"}
 
 
 @app.get("/api/dashboard/summary")
