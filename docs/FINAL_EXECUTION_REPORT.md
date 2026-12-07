@@ -91,6 +91,7 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 - Final report commit: `a411a06` (`Record verified Stage 2 commit and push status`).
 - Stage 3 implementation commit: `85bd8f7` (`Add Stage 3 training, evaluation and wound assessment pipeline`).
 - Stage 4 implementation commit: `ea01151`.
+- Stage 5 implementation commit: `3ba4e65` (`Complete Stage 5 segmentation training and model validation`).
 - Push status: confirmed. `main` is synchronized with the requested repository.
 
 ## Known issues
