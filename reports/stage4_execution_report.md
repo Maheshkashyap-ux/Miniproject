@@ -36,6 +36,11 @@ Lower Limb exact-deduplicated classification manifests contain 5,265 records. Th
 - Live database dashboard summary returned actual zero counts before demonstration records were created.
 - Streamlit startup requires a final dedicated health probe.
 
+## Git status
+
+- Stage 4 implementation commit: `ea01151`.
+- Branch `main` pushed and synchronized with `origin/main`.
+
 ## Remaining limitations
 
 - Segmentation checkpoint training did not complete in CPU-only hardware.

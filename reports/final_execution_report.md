@@ -23,6 +23,12 @@
 - Live Streamlit health endpoint verified.
 - Clinical validation: not performed.
 
+## Git status
+
+- Stage 4 implementation commit: `ea01151`.
+- Repository: https://github.com/Maheshkashyap-ux/Miniproject.git
+- Push confirmed; local `main` synchronized with `origin/main`.
+
 ## Remaining limitations
 
 - Segmentation training did not finish on CPU.
