@@ -28,6 +28,18 @@ class Wound(Base):
     observations: Mapped[list["Observation"]] = relationship(back_populates="wound")
 
 
+class Prediction(Base):
+    __tablename__ = "predictions"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    observation_id: Mapped[int] = mapped_column(ForeignKey("observations.id"), nullable=False)
+    classification_result: Mapped[str] = mapped_column(String(32), nullable=False)
+    classification_confidence: Mapped[float] = mapped_column(Float, nullable=False)
+    segmentation_available: Mapped[bool] = mapped_column(nullable=False, default=False)
+    wound_area_pixels: Mapped[float | None] = mapped_column(Float, nullable=True)
+    model_version: Mapped[str] = mapped_column(String(64), nullable=False)
+
+
 class Observation(Base):
     __tablename__ = "observations"
 

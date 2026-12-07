@@ -73,7 +73,7 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 
 ## Tests
 
-- Full suite: 35 passed.
+- Full suite: 38 passed.
 - Training smoke test: U-Net and ResNet forward/loss/checkpoint paths passed.
 - Coverage: 65% across measured implementation modules and scripts.
 - U-Net and ResNet forward smoke tests passed.

@@ -25,6 +25,7 @@ data/processed/**
 data/splits/**
 data/sample/**
 reports/figures/**
+reports/*.pdf
 reports/evaluation/**
 
 .DS_Store

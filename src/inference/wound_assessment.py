@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import datetime
 from pathlib import Path
+from time import perf_counter
 
 import numpy as np
 import torch
@@ -44,6 +45,7 @@ class WoundAssessmentService:
             self.segmenter_loaded = True
 
     def assess(self, image_path: str | Path) -> dict:
+        started = perf_counter()
         path = Path(image_path)
         if not path.is_file():
             raise ValueError("Image file does not exist")
@@ -58,11 +60,13 @@ class WoundAssessmentService:
         result = {
             "assessment_timestamp": datetime.now().isoformat(),
             "image_quality_status": "acceptable" if min(width, height) >= 128 else "low_resolution",
-            "model_version": "stage3-untrained-checkpoints",
+            "model_version": "resnet18-stage3-cpu-epoch1" if self.classifier_loaded else "classification-checkpoint-unavailable",
             "wound_presence_prediction": None,
             "classification_confidence": None,
             "segmentation_mask": None,
             "wound_area_pixels": None,
+            "bounding_box": None,
+            "processing_time_ms": None,
             "warnings": [],
         }
 
@@ -91,8 +95,16 @@ class WoundAssessmentService:
                 Image.fromarray(mask * 255).resize((width, height), Image.Resampling.NEAREST),
                 dtype=np.uint8,
             )
+            coordinates = np.column_stack(np.where(mask_full > 0))
+            if coordinates.size:
+                y_min, x_min = coordinates.min(axis=0)
+                y_max, x_max = coordinates.max(axis=0)
+                result["bounding_box"] = {"x": int(x_min), "y": int(y_min), "width": int(x_max - x_min + 1), "height": int(y_max - y_min + 1)}
+            else:
+                result["bounding_box"] = {"x": 0, "y": 0, "width": 0, "height": 0}
             result["segmentation_mask"] = mask_full
             result["wound_area_pixels"] = int(np.count_nonzero(mask_full))
 
+        result["processing_time_ms"] = round((perf_counter() - started) * 1000, 2)
         result["warnings"].append("Image-derived monitoring output is not a clinical diagnosis")
         return result
