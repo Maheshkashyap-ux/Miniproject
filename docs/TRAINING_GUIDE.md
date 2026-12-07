@@ -14,7 +14,7 @@ The Lower Limb classification task uses wound-main as `Wound` and `Nomal/` as `H
 
 ## Segmentation
 
-The initial binary manifest uses only CO2 masks whose unique grayscale values are compatible with binary 0/255 encoding. Lower Limb masks remain excluded until their encoding is documented and validated.
+The corrected binary segmentation manifest contains 2,508 exact-deduplicated Lower Limb pairs plus 52 CO2 masks whose unique grayscale values are compatible with binary 0/255 encoding. Lower Limb grayscale masks use a documented 127 threshold because the source has not provided a separate mask-encoding specification.
 
 ## Smoke testing
 

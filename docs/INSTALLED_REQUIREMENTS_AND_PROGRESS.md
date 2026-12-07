@@ -36,9 +36,11 @@ C:/Users/yogis/AppData/Local/Python/pythoncore-3.11-64/python.exe -m pip install
 - SurgWound embedded base64 and question/report JSON handling implemented.
 - CO2 exact stem pairing and directory-aware mask discovery implemented.
 - RGB loading, mask resizing, normalization, paired augmentation, duplicate detection, split manifests, U-Net, ResNet-18, SQLite models, longitudinal area calculations, API, and Streamlit foundations implemented.
-- 27 pytest tests passed after the integration implementation; coverage reached 65%; FastAPI startup warnings were modernized.
+- 35 pytest tests passed after Stage 3 implementation; the HTTPX/FastAPI warning remains informational.
 - FastAPI live startup and `/health` passed. Streamlit live startup and `_stcore/health` passed.
-- Fixed-seed manifests generated: 5,265 classification records and 52 binary CO2 segmentation records.
+- Fixed-seed manifests generated: 5,265 classification records and 2,560 binary segmentation records (2,508 Lower Limb plus 52 CO2).
+- Actual ResNet-18 one-epoch test accuracy: 98.1013% on 790 untouched test records.
+- Segmentation training infrastructure and checkpoint logic completed; no segmentation checkpoint was produced on CPU.
 - Git ignore protects raw datasets, processed data, environment, databases, and checkpoints.
 
 ## Outstanding tasks
@@ -47,5 +49,5 @@ C:/Users/yogis/AppData/Local/Python/pythoncore-3.11-64/python.exe -m pip install
 - Lower Limb mask encoding requires source validation before segmentation use.
 - SurgWound is not longitudinal and has no patient/wound/observation identifiers in inspected records.
 - CO2 multiclass masks and TXT label semantics require further source validation.
-- Git commits: `7b7dcd0` and `a411a06`.
+- Git commit and push status for Stage 3 are pending final verification.
 - GitHub push status: confirmed for branch `main`.

@@ -1,0 +1,16 @@
+{
+  "train_loss": [
+    0.127829
+  ],
+  "val_loss": [
+    0.035794
+  ],
+  "train_accuracy": [
+    null
+  ],
+  "val_accuracy": [
+    null
+  ],
+  "completed_epochs": 1,
+  "run_status": "stopped_after_epoch_1_on_cpu"
+}

@@ -35,6 +35,19 @@ python scripts/inspect_datasets.py
 
 This creates `data/metadata/dataset_inspection.json` and `data/metadata/dataset_summary.csv` plus a console report.
 
+## Stage 3 training commands
+
+```powershell
+python scripts/smoke_training.py
+python scripts/prepare_splits.py
+python scripts/train_classifier.py --epochs 3 --batch-size 16 --learning-rate 0.0001 --seed 42
+python scripts/train_segmentation.py --epochs 2 --batch-size 4 --learning-rate 0.001 --seed 42 --image-size 256
+python scripts/evaluate_classification.py
+python scripts/evaluate_segmentation.py
+```
+
+Training may run on CPU. It must not claim clinical validation or test-set tuning.
+
 ## Run tests
 
 ```powershell

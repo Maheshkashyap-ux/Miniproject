@@ -2,13 +2,15 @@
 
 from contextlib import asynccontextmanager
 from datetime import datetime
+from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, UploadFile, File
 from pydantic import BaseModel, Field
 
 from src.database.database import SessionLocal, init_db
 from src.database.models import Observation, Patient, Wound
 from src.database.repository import create_observation, create_patient, create_wound
+from src.inference.wound_assessment import WoundAssessmentService
 
 @asynccontextmanager
 async def lifespan(application: FastAPI):
@@ -17,6 +19,10 @@ async def lifespan(application: FastAPI):
 
 
 app = FastAPI(title="WoundTrack Edge", version="0.1.0", lifespan=lifespan)
+assessment_service = WoundAssessmentService(
+    classification_checkpoint="models/classification/best_model.pth",
+    segmentation_checkpoint="models/segmentation/best_model.pth",
+)
 
 
 class PatientCreate(BaseModel):
@@ -65,6 +71,30 @@ def add_wound(payload: WoundCreate) -> dict:
             raise HTTPException(status_code=404, detail="Patient not found")
         wound = create_wound(session, payload.patient_id, payload.wound_id)
         return {"id": wound.id, "wound_id": wound.wound_id, "patient_id": wound.patient_id}
+
+
+@app.post("/assess/upload")
+async def assess_upload(file: UploadFile = File(...)) -> dict:
+    suffix = Path(file.filename or "upload").suffix.lower()
+    if suffix not in {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"}:
+        raise HTTPException(status_code=400, detail="Unsupported image format")
+
+    upload_root = Path("data/processed/uploads")
+    upload_root.mkdir(parents=True, exist_ok=True)
+    destination = upload_root / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{file.filename or 'upload'}"
+    destination.write_bytes(await file.read())
+
+    try:
+        result = assessment_service.assess(destination)
+    except (ValueError, OSError) as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+
+    mask = result.pop("segmentation_mask", None)
+    if mask is not None:
+        result["segmentation_mask_available"] = True
+    else:
+        result["segmentation_mask_available"] = False
+    return result
 
 
 @app.post("/observations")

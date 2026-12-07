@@ -10,6 +10,10 @@ env/
 .env
 *.sqlite3
 *.db
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+models/**/*.safetensors
 models/checkpoints/*.pt
 models/checkpoints/*.pth
 models/checkpoints/*.ckpt

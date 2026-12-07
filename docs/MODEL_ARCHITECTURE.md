@@ -2,7 +2,7 @@
 
 ## Segmentation
 
-A reusable U-Net accepts RGB tensors and produces a single-channel binary wound mask. The primary training loss should combine Dice and BCE. Training is not started until binary mask encoding and loader smoke tests are verified.
+A reusable U-Net accepts RGB tensors and produces a single-channel binary wound mask. The primary training loss combines Dice and BCE. The binary manifest uses 2,508 Lower Limb pairs and 52 CO2 pairs; Lower Limb masks use a 127 grayscale threshold and remain separately identified by source.
 
 ## Wound-versus-healthy classification
 

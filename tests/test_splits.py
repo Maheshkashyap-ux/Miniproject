@@ -22,6 +22,44 @@ def test_classification_and_segmentation_manifests_do_not_overlap(tmp_path: Path
         assert row["split"] in {"train", "validation", "test"}
 
 
+def test_classification_group_ids_do_not_cross_splits():
+    from scripts.prepare_splits import SPLIT_ROOT
+
+    split_groups = {}
+    for filename in ("classification_train.csv", "classification_val.csv", "classification_test.csv"):
+        path = SPLIT_ROOT / filename
+        if not path.exists():
+            continue
+        with path.open("r", newline="", encoding="utf-8") as file:
+            rows = list(csv.DictReader(file))
+        split_name = filename.replace("classification_", "").replace(".csv", "")
+        split_groups[split_name] = {row["group_id"] for row in rows}
+
+    split_names = list(split_groups)
+    for index, left in enumerate(split_names):
+        for right in split_names[index + 1:]:
+            assert split_groups[left].isdisjoint(split_groups[right])
+
+
+def test_segmentation_group_ids_do_not_cross_splits():
+    from scripts.prepare_splits import SPLIT_ROOT
+
+    split_groups = {}
+    for filename in ("segmentation_train.csv", "segmentation_val.csv", "segmentation_test.csv"):
+        path = SPLIT_ROOT / filename
+        if not path.exists():
+            continue
+        with path.open("r", newline="", encoding="utf-8") as file:
+            rows = list(csv.DictReader(file))
+        split_name = filename.replace("segmentation_", "").replace(".csv", "")
+        split_groups[split_name] = {row["group_id"] for row in rows}
+
+    split_names = list(split_groups)
+    for index, left in enumerate(split_names):
+        for right in split_names[index + 1:]:
+            assert split_groups[left].isdisjoint(split_groups[right])
+
+
 def test_split_csv_headers_and_rows():
     from scripts.prepare_splits import SPLIT_ROOT
 

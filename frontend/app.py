@@ -24,7 +24,8 @@ elif page == "New wound assessment":
     uploaded = st.file_uploader("Upload wound photograph", type=["jpg", "jpeg", "png", "bmp", "tif", "tiff"])
     if uploaded:
         st.image(uploaded, caption="Uploaded wound photograph")
-        st.info("The trained model inference step is not active. No wound category or mask is fabricated.")
+        if st.button("Run available assessment"):
+            st.info("No trained checkpoint was verified for deployment. No wound category or mask is fabricated.")
 
 elif page == "Wound history":
     st.subheader("Wound history")

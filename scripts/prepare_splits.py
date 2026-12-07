@@ -80,10 +80,41 @@ def prepare_classification() -> list[dict]:
 
 
 def prepare_segmentation() -> list[dict]:
-    root = RAW_ROOT / "co2wounds"
-    image_root = root / "JPEGImages"
-    mask_root = root / "Mask"
     records = []
+
+    lower_root = RAW_ROOT / "lower_limb_v3"
+    lower_images = lower_root / "wound_main"
+    lower_masks = lower_root / "wound_mask"
+    seen_image_hashes: set[str] = set()
+
+    for image_path in sorted(lower_images.glob("*.jpg")):
+        suffix = image_path.stem.rsplit("-", 1)[-1]
+        mask_path = lower_masks / f"wound_mask-{suffix}.jpg"
+        if not mask_path.exists():
+            continue
+        image_digest = sha256(image_path)
+        if image_digest in seen_image_hashes:
+            continue
+        seen_image_hashes.add(image_digest)
+
+        mask = np.asarray(Image.open(mask_path).convert("L"))
+        binary = mask >= 127
+        foreground_fraction = float(binary.mean())
+        if foreground_fraction <= 0.0 or foreground_fraction >= 1.0:
+            continue
+
+        records.append({
+            "image_path": str(image_path),
+            "mask_path": str(mask_path),
+            "label": "Wound",
+            "dataset_source": "lower_limb_v3",
+            "group_id": image_digest,
+            "mask_conversion": "grayscale_threshold_127",
+        })
+
+    co2_root = RAW_ROOT / "co2wounds"
+    image_root = co2_root / "JPEGImages"
+    mask_root = co2_root / "Mask"
 
     for image_path in sorted(image_root.glob("*")):
         if not image_path.is_file():
@@ -101,6 +132,7 @@ def prepare_segmentation() -> list[dict]:
             "label": "Wound",
             "dataset_source": "co2wounds",
             "group_id": sha256(image_path),
+            "mask_conversion": "confirmed_binary",
         })
 
     assignment = split_indices(len(records))
@@ -113,7 +145,7 @@ def prepare_segmentation() -> list[dict]:
         write_csv(
             SPLIT_ROOT / f"segmentation_{filename_split}.csv",
             split_rows,
-            ["image_path", "mask_path", "label", "dataset_source", "group_id", "split"],
+            ["image_path", "mask_path", "label", "dataset_source", "group_id", "mask_conversion", "split"],
         )
     return records
 
