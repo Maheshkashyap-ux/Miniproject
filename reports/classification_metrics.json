@@ -4,6 +4,8 @@
   "checkpoint": "models/classification/best_model.pth",
   "completed_epochs": 1,
   "test_record_count": 852,
+  "split_method": "SHA-256 exact deduplication plus 8x8 dHash perceptual grouping",
+  "cross_split_near_duplicate_overlap": 0,
   "split_seed": 42,
   "hardware": "CPU only",
   "accuracy": 0.9870892018779343,

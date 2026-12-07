@@ -1,0 +1,27 @@
+{
+  "lower_limb_v3": {
+    "wound_images": 2686,
+    "wound_masks": 2686,
+    "healthy_images": 2757,
+    "classification_training": true,
+    "segmentation_training": true,
+    "usable_segmentation_pairs": 2508
+  },
+  "co2wounds": {
+    "images": 164,
+    "masks": 164,
+    "labels": 164,
+    "binary_masks": 52,
+    "multiclass_masks_excluded_from_binary_training": 112,
+    "classification_training": false,
+    "segmentation_training": true
+  },
+  "surgwound": {
+    "question_report_records": 5600,
+    "valid_decoded_images": 5600,
+    "healing_status_records": 686,
+    "classification_training": "separate Healing Status attribute only",
+    "segmentation_training": false,
+    "longitudinal_training": false
+  }
+}

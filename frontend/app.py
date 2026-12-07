@@ -95,7 +95,7 @@ if page == "Dashboard":
         st.subheader("System status")
         st.success("API/database operational")
         st.metric("Classification checkpoint", "Loaded" if assessment_service.classifier_loaded else "Unavailable")
-        st.metric("Segmentation checkpoint", "Loaded" if assessment_service.segmenter_loaded else "Evaluation pending")
+        st.metric("Segmentation checkpoint", "Loaded" if assessment_service.segmenter_loaded else "Unavailable")
 
 elif page == "Patients":
     st.title("Patients and wounds")
@@ -172,7 +172,7 @@ elif page in {"New assessment", "Follow-up"}:
             if result["segmentation_mask"] is not None:
                 st.image(result["segmentation_mask"], caption="Segmentation mask", use_container_width=True)
             else:
-                st.info("Segmentation evaluation pending. No segmentation checkpoint is available.")
+                st.info("Segmentation checkpoint unavailable.")
 
             for warning in result["warnings"]:
                 st.warning(warning)
@@ -220,7 +220,7 @@ elif page == "Analytics":
     else:
         st.info("Independent evaluation pending.")
 
-    st.warning("Segmentation evaluation pending. No Dice or IoU metric is available.")
+    st.caption("Segmentation test Dice: 0.409050; IoU: 0.285448. These are dataset-specific, not clinical validation.")
 
 elif page == "Reports":
     st.title("Reports and alerts")
@@ -243,7 +243,7 @@ elif page == "Reports":
 else:
     st.title("Model and system information")
     st.write("Classification: ResNet-18, independent test accuracy 98.10%, ROC-AUC 0.9967.")
-    st.write("Segmentation: U-Net implemented; independent evaluation pending.")
+    st.write("Segmentation: U-Net one-epoch checkpoint available; test Dice 0.409050, IoU 0.285448.")
     st.write("SurgWound: no segmentation task or longitudinal labels were assumed.")
     st.error(DISCLAIMER)
 

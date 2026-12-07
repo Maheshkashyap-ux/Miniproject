@@ -11,6 +11,7 @@
 - Streamlit dashboard with dashboard, patient, assessment, follow-up, analytics, reports, and settings screens.
 - Upload, webcam capture, image preview, follow-up selection, trajectory support, and report download workflows.
 - 41 passing tests.
+- Both live classification and segmentation checkpoints load on CPU; `/api/model/metrics` returns actual JSON metrics.
 
 ## Actual model metrics
 
@@ -27,6 +28,7 @@
 
 - Stage 4 implementation commit: `ea01151`.
 - Stage 5 implementation commit: `3ba4e65`.
+- Stage 6 source commit pending final verification and push.
 - Stage 5 source commit pending final verification and push.
 - Repository: https://github.com/Maheshkashyap-ux/Miniproject.git
 - Push confirmed; local `main` synchronized with `origin/main`.

@@ -1,0 +1,69 @@
+{
+  "question_files": [
+    "test_question.json",
+    "train_question.json",
+    "val_question.json"
+  ],
+  "valid_decoded_images": 4914,
+  "invalid_decoded_images": 0,
+  "field_counts": {
+    "Closure Method": 492,
+    "Edema": 554,
+    "Erythema": 660,
+    "Exudate Type": 626,
+    "Healing Status": 686,
+    "Infection Risk Assessment": 686,
+    "Urgency Level": 686,
+    "Wound Location": 524
+  },
+  "answer_counts_by_field": {
+    "Closure Method": {
+      "Adhesives": 19,
+      "Invisible": 115,
+      "Staples": 8,
+      "Sutures": 350
+    },
+    "Edema": {
+      "Existent": 81,
+      "Non-existent": 473
+    },
+    "Erythema": {
+      "Existent": 191,
+      "Non-existent": 469
+    },
+    "Exudate Type": {
+      "Non-existent": 531,
+      "Purulent": 19,
+      "Sanguineous": 29,
+      "Seropurulent": 11,
+      "Serous": 36
+    },
+    "Healing Status": {
+      "Healed": 406,
+      "Not Healed": 280
+    },
+    "Infection Risk Assessment": {
+      "High": 23,
+      "Low": 573,
+      "Medium": 90
+    },
+    "Urgency Level": {
+      "Clinic Visit (Yellow): Requires professional evaluation within 48 hours": 68,
+      "Emergency Care (Red): Seek immediate medical attention": 18,
+      "Home Care (Green): Manage with routine care": 600
+    },
+    "Wound Location": {
+      "Abdomen": 112,
+      "Ankle": 72,
+      "Cervical region": 26,
+      "Facial region": 66,
+      "Manus": 35,
+      "Other": 178,
+      "Patella": 35
+    }
+  },
+  "identifier_keys_found": [],
+  "longitudinal_training_supported": false,
+  "segmentation_supported": false,
+  "safe_attribute_task": true
+}

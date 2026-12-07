@@ -1,0 +1,28 @@
+{
+  "lower_limb_v3": {
+    "images": 2686,
+    "masks": 2686,
+    "normal_images": 2757,
+    "classification_training": "wound_main versus Nomal",
+    "segmentation_training": "numeric-suffix paired wound masks with 127 threshold",
+    "usable_segmentation_pairs": 2508,
+    "excluded_reasons": ["139 duplicate wound-main exact SHA-256 groups contribute 178 extra copies excluded"]
+  },
+  "co2wounds": {
+    "images": 164,
+    "masks": 164,
+    "labels": 164,
+    "binary_masks": 52,
+    "multiclass_or_nonbinary_masks": 112,
+    "classification_training": false,
+    "segmentation_training": "52 binary-compatible masks only"
+  },
+  "surgwound": {
+    "question_report_records": 5600,
+    "valid_decoded_images": 5600,
+    "valid_segmentation_masks": 0,
+    "patient_or_wound_or_observation_identifier_keys": [],
+    "classification_training": "Healing Status attribute-only pipeline possible; no binary wound classification forced",
+    "longitudinal_training": false
+  }
+}

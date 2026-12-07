@@ -25,6 +25,8 @@ Independent test metrics:
 - Wound precision/recall/F1: 98.93048128342246% / 98.14323607427056% / 98.53528628495339%.
 - ROC-AUC: 0.9972916375820188.
 - Confusion matrix: [[471, 4], [7, 370]].
+- Validation ECE (10 bins): 0.0143397964.
+- Validation Brier score: 0.0129012643.
 
 Patient/wound identifiers are unavailable, so the split uses SHA-256 exact-deduplication and 8x8 dHash perceptual grouping. This is not patient-level grouping.
 

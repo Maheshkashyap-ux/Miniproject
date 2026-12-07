@@ -1,0 +1,687 @@
+id,image_name,answer,dataset_source
+424.jpg_healing_status,424.jpg,Not Healed,surgwound
+679.jpg_healing_status,679.jpg,Healed,surgwound
+663.jpg_healing_status,663.jpg,Healed,surgwound
+714.jpg_healing_status,714.jpg,Healed,surgwound
+880.jpg_healing_status,880.jpg,Not Healed,surgwound
+457.jpg_healing_status,457.jpg,Healed,surgwound
+194.jpg_healing_status,194.jpg,Not Healed,surgwound
+501.jpg_healing_status,501.jpg,Healed,surgwound
+93.jpg_healing_status,93.jpg,Healed,surgwound
+110.jpg_healing_status,110.jpg,Healed,surgwound
+470.jpg_healing_status,470.jpg,Healed,surgwound
+41.jpg_healing_status,41.jpg,Healed,surgwound
+807.jpg_healing_status,807.jpg,Healed,surgwound
+3.jpg_healing_status,3.jpg,Not Healed,surgwound
+385.jpg_healing_status,385.jpg,Healed,surgwound
+267.jpg_healing_status,267.jpg,Not Healed,surgwound
+590.jpg_healing_status,590.jpg,Not Healed,surgwound
+125.jpg_healing_status,125.jpg,Healed,surgwound
+46.jpg_healing_status,46.jpg,Healed,surgwound
+237.jpg_healing_status,237.jpg,Not Healed,surgwound
+899.jpg_healing_status,899.jpg,Not Healed,surgwound
+709.jpg_healing_status,709.jpg,Not Healed,surgwound
+193.jpg_healing_status,193.jpg,Healed,surgwound
+984.jpg_healing_status,984.jpg,Healed,surgwound
+311.jpg_healing_status,311.jpg,Healed,surgwound
+44.jpg_healing_status,44.jpg,Healed,surgwound
+111.jpg_healing_status,111.jpg,Not Healed,surgwound
+478.jpg_healing_status,478.jpg,Not Healed,surgwound
+459.jpg_healing_status,459.jpg,Not Healed,surgwound
+626.jpg_healing_status,626.jpg,Healed,surgwound
+25.jpg_healing_status,25.jpg,Not Healed,surgwound
+253.jpg_healing_status,253.jpg,Not Healed,surgwound
+146.jpg_healing_status,146.jpg,Not Healed,surgwound
+139.jpg_healing_status,139.jpg,Healed,surgwound
+79.jpg_healing_status,79.jpg,Healed,surgwound
+521.jpg_healing_status,521.jpg,Healed,surgwound
+419.jpg_healing_status,419.jpg,Not Healed,surgwound
+842.jpg_healing_status,842.jpg,Healed,surgwound
+787.jpg_healing_status,787.jpg,Not Healed,surgwound
+578.jpg_healing_status,578.jpg,Healed,surgwound
+937.jpg_healing_status,937.jpg,Not Healed,surgwound
+700.jpg_healing_status,700.jpg,Not Healed,surgwound
+143.jpg_healing_status,143.jpg,Healed,surgwound
+944.jpg_healing_status,944.jpg,Healed,surgwound
+66.jpg_healing_status,66.jpg,Not Healed,surgwound
+68.jpg_healing_status,68.jpg,Healed,surgwound
+299.jpg_healing_status,299.jpg,Healed,surgwound
+63.jpg_healing_status,63.jpg,Healed,surgwound
+87.jpg_healing_status,87.jpg,Not Healed,surgwound
+334.jpg_healing_status,334.jpg,Healed,surgwound
+124.jpg_healing_status,124.jpg,Not Healed,surgwound
+411.jpg_healing_status,411.jpg,Healed,surgwound
+705.jpg_healing_status,705.jpg,Not Healed,surgwound
+13.jpg_healing_status,13.jpg,Healed,surgwound
+178.jpg_healing_status,178.jpg,Not Healed,surgwound
+477.jpg_healing_status,477.jpg,Not Healed,surgwound
+214.jpg_healing_status,214.jpg,Not Healed,surgwound
+22.jpg_healing_status,22.jpg,Healed,surgwound
+811.jpg_healing_status,811.jpg,Healed,surgwound
+788.jpg_healing_status,788.jpg,Not Healed,surgwound
+659.jpg_healing_status,659.jpg,Healed,surgwound
+602.jpg_healing_status,602.jpg,Healed,surgwound
+974.jpg_healing_status,974.jpg,Healed,surgwound
+100.jpg_healing_status,100.jpg,Healed,surgwound
+436.jpg_healing_status,436.jpg,Not Healed,surgwound
+315.jpg_healing_status,315.jpg,Not Healed,surgwound
+392.jpg_healing_status,392.jpg,Healed,surgwound
+495.jpg_healing_status,495.jpg,Healed,surgwound
+686.jpg_healing_status,686.jpg,Healed,surgwound
+30.jpg_healing_status,30.jpg,Healed,surgwound
+257.jpg_healing_status,257.jpg,Not Healed,surgwound
+104.jpg_healing_status,104.jpg,Healed,surgwound
+544.jpg_healing_status,544.jpg,Healed,surgwound
+75.jpg_healing_status,75.jpg,Healed,surgwound
+67.jpg_healing_status,67.jpg,Healed,surgwound
+268.jpg_healing_status,268.jpg,Not Healed,surgwound
+985.jpg_healing_status,985.jpg,Not Healed,surgwound
+134.jpg_healing_status,134.jpg,Healed,surgwound
+592.jpg_healing_status,592.jpg,Not Healed,surgwound
+777.jpg_healing_status,777.jpg,Not Healed,surgwound
+180.jpg_healing_status,180.jpg,Healed,surgwound
+15.jpg_healing_status,15.jpg,Healed,surgwound
+884.jpg_healing_status,884.jpg,Healed,surgwound
+983.jpg_healing_status,983.jpg,Not Healed,surgwound
+612.jpg_healing_status,612.jpg,Not Healed,surgwound
+786.jpg_healing_status,786.jpg,Not Healed,surgwound
+465.jpg_healing_status,465.jpg,Not Healed,surgwound
+657.jpg_healing_status,657.jpg,Healed,surgwound
+942.jpg_healing_status,942.jpg,Not Healed,surgwound
+99.jpg_healing_status,99.jpg,Healed,surgwound
+928.jpg_healing_status,928.jpg,Not Healed,surgwound
+973.jpg_healing_status,973.jpg,Not Healed,surgwound
+533.jpg_healing_status,533.jpg,Healed,surgwound
+511.jpg_healing_status,511.jpg,Healed,surgwound
+718.jpg_healing_status,718.jpg,Healed,surgwound
+209.jpg_healing_status,209.jpg,Healed,surgwound
+291.jpg_healing_status,291.jpg,Healed,surgwound
+282.jpg_healing_status,282.jpg,Not Healed,surgwound
+90.jpg_healing_status,90.jpg,Not Healed,surgwound
+276.jpg_healing_status,276.jpg,Healed,surgwound
+471.jpg_healing_status,471.jpg,Healed,surgwound
+119.jpg_healing_status,119.jpg,Not Healed,surgwound
+520.jpg_healing_status,520.jpg,Not Healed,surgwound
+588.jpg_healing_status,588.jpg,Healed,surgwound
+933.jpg_healing_status,933.jpg,Not Healed,surgwound
+582.jpg_healing_status,582.jpg,Healed,surgwound
+560.jpg_healing_status,560.jpg,Healed,surgwound
+734.jpg_healing_status,734.jpg,Healed,surgwound
+625.jpg_healing_status,625.jpg,Not Healed,surgwound
+717.jpg_healing_status,717.jpg,Not Healed,surgwound
+442.jpg_healing_status,442.jpg,Healed,surgwound
+675.jpg_healing_status,675.jpg,Healed,surgwound
+943.jpg_healing_status,943.jpg,Not Healed,surgwound
+77.jpg_healing_status,77.jpg,Healed,surgwound
+265.jpg_healing_status,265.jpg,Not Healed,surgwound
+396.jpg_healing_status,396.jpg,Healed,surgwound
+155.jpg_healing_status,155.jpg,Not Healed,surgwound
+805.jpg_healing_status,805.jpg,Not Healed,surgwound
+240.jpg_healing_status,240.jpg,Healed,surgwound
+405.jpg_healing_status,405.jpg,Healed,surgwound
+575.jpg_healing_status,575.jpg,Healed,surgwound
+377.jpg_healing_status,377.jpg,Healed,surgwound
+31.jpg_healing_status,31.jpg,Healed,surgwound
+451.jpg_healing_status,451.jpg,Healed,surgwound
+372.jpg_healing_status,372.jpg,Healed,surgwound
+576.jpg_healing_status,576.jpg,Healed,surgwound
+634.jpg_healing_status,634.jpg,Healed,surgwound
+623.jpg_healing_status,623.jpg,Healed,surgwound
+674.jpg_healing_status,674.jpg,Healed,surgwound
+476.jpg_healing_status,476.jpg,Healed,surgwound
+553.jpg_healing_status,553.jpg,Healed,surgwound
+806.jpg_healing_status,806.jpg,Healed,surgwound
+481.jpg_healing_status,481.jpg,Not Healed,surgwound
+767.jpg_healing_status,767.jpg,Not Healed,surgwound
+445.jpg_healing_status,445.jpg,Not Healed,surgwound
+907.jpg_healing_status,907.jpg,Healed,surgwound
+382.jpg_healing_status,382.jpg,Healed,surgwound
+606.jpg_healing_status,606.jpg,Healed,surgwound
+76.jpg_healing_status,76.jpg,Not Healed,surgwound
+403.jpg_healing_status,403.jpg,Not Healed,surgwound
+286.jpg_healing_status,286.jpg,Healed,surgwound
+678.jpg_healing_status,678.jpg,Not Healed,surgwound
+561.jpg_healing_status,561.jpg,Not Healed,surgwound
+792.jpg_healing_status,792.jpg,Not Healed,surgwound
+930.jpg_healing_status,930.jpg,Healed,surgwound
+799.jpg_healing_status,799.jpg,Healed,surgwound
+32.jpg_healing_status,32.jpg,Healed,surgwound
+548.jpg_healing_status,548.jpg,Healed,surgwound
+308.jpg_healing_status,308.jpg,Healed,surgwound
+497.jpg_healing_status,497.jpg,Healed,surgwound
+200.jpg_healing_status,200.jpg,Not Healed,surgwound
+839.jpg_healing_status,839.jpg,Healed,surgwound
+217.jpg_healing_status,217.jpg,Not Healed,surgwound
+303.jpg_healing_status,303.jpg,Healed,surgwound
+542.jpg_healing_status,542.jpg,Healed,surgwound
+779.jpg_healing_status,779.jpg,Not Healed,surgwound
+121.jpg_healing_status,121.jpg,Not Healed,surgwound
+279.jpg_healing_status,279.jpg,Not Healed,surgwound
+58.jpg_healing_status,58.jpg,Healed,surgwound
+538.jpg_healing_status,538.jpg,Healed,surgwound
+202.jpg_healing_status,202.jpg,Not Healed,surgwound
+361.jpg_healing_status,361.jpg,Healed,surgwound
+241.jpg_healing_status,241.jpg,Healed,surgwound
+401.jpg_healing_status,401.jpg,Not Healed,surgwound
+400.jpg_healing_status,400.jpg,Not Healed,surgwound
+466.jpg_healing_status,466.jpg,Not Healed,surgwound
+841.jpg_healing_status,841.jpg,Healed,surgwound
+221.jpg_healing_status,221.jpg,Not Healed,surgwound
+223.jpg_healing_status,223.jpg,Healed,surgwound
+920.jpg_healing_status,920.jpg,Not Healed,surgwound
+345.jpg_healing_status,345.jpg,Not Healed,surgwound
+18.jpg_healing_status,18.jpg,Healed,surgwound
+305.jpg_healing_status,305.jpg,Not Healed,surgwound
+109.jpg_healing_status,109.jpg,Healed,surgwound
+498.jpg_healing_status,498.jpg,Healed,surgwound
+744.jpg_healing_status,744.jpg,Healed,surgwound
+62.jpg_healing_status,62.jpg,Healed,surgwound
+197.jpg_healing_status,197.jpg,Not Healed,surgwound
+313.jpg_healing_status,313.jpg,Healed,surgwound
+669.jpg_healing_status,669.jpg,Not Healed,surgwound
+990.jpg_healing_status,990.jpg,Not Healed,surgwound
+749.jpg_healing_status,749.jpg,Healed,surgwound
+428.jpg_healing_status,428.jpg,Not Healed,surgwound
+624.jpg_healing_status,624.jpg,Not Healed,surgwound
+687.jpg_healing_status,687.jpg,Healed,surgwound
+963.jpg_healing_status,963.jpg,Healed,surgwound
+637.jpg_healing_status,637.jpg,Not Healed,surgwound
+677.jpg_healing_status,677.jpg,Not Healed,surgwound
+74.jpg_healing_status,74.jpg,Healed,surgwound
+752.jpg_healing_status,752.jpg,Not Healed,surgwound
+660.jpg_healing_status,660.jpg,Healed,surgwound
+352.jpg_healing_status,352.jpg,Not Healed,surgwound
+591.jpg_healing_status,591.jpg,Not Healed,surgwound
+843.jpg_healing_status,843.jpg,Not Healed,surgwound
+151.jpg_healing_status,151.jpg,Healed,surgwound
+98.jpg_healing_status,98.jpg,Healed,surgwound
+525.jpg_healing_status,525.jpg,Not Healed,surgwound
+152.jpg_healing_status,152.jpg,Healed,surgwound
+72.jpg_healing_status,72.jpg,Healed,surgwound
+290.jpg_healing_status,290.jpg,Healed,surgwound
+853.jpg_healing_status,853.jpg,Not Healed,surgwound
+580.jpg_healing_status,580.jpg,Not Healed,surgwound
+820.jpg_healing_status,820.jpg,Not Healed,surgwound
+609.jpg_healing_status,609.jpg,Not Healed,surgwound
+161.jpg_healing_status,161.jpg,Healed,surgwound
+444.jpg_healing_status,444.jpg,Not Healed,surgwound
+17.jpg_healing_status,17.jpg,Healed,surgwound
+600.jpg_healing_status,600.jpg,Not Healed,surgwound
+309.jpg_healing_status,309.jpg,Not Healed,surgwound
+579.jpg_healing_status,579.jpg,Not Healed,surgwound
+165.jpg_healing_status,165.jpg,Healed,surgwound
+968.jpg_healing_status,968.jpg,Not Healed,surgwound
+641.jpg_healing_status,641.jpg,Healed,surgwound
+785.jpg_healing_status,785.jpg,Healed,surgwound
+69.jpg_healing_status,69.jpg,Healed,surgwound
+607.jpg_healing_status,607.jpg,Healed,surgwound
+158.jpg_healing_status,158.jpg,Not Healed,surgwound
+473.jpg_healing_status,473.jpg,Not Healed,surgwound
+86.jpg_healing_status,86.jpg,Not Healed,surgwound
+868.jpg_healing_status,868.jpg,Not Healed,surgwound
+129.jpg_healing_status,129.jpg,Healed,surgwound
+475.jpg_healing_status,475.jpg,Healed,surgwound
+269.jpg_healing_status,269.jpg,Healed,surgwound
+170.jpg_healing_status,170.jpg,Healed,surgwound
+778.jpg_healing_status,778.jpg,Healed,surgwound
+167.jpg_healing_status,167.jpg,Healed,surgwound
+878.jpg_healing_status,878.jpg,Healed,surgwound
+259.jpg_healing_status,259.jpg,Healed,surgwound
+453.jpg_healing_status,453.jpg,Healed,surgwound
+45.jpg_healing_status,45.jpg,Healed,surgwound
+829.jpg_healing_status,829.jpg,Healed,surgwound
+366.jpg_healing_status,366.jpg,Not Healed,surgwound
+566.jpg_healing_status,566.jpg,Healed,surgwound
+737.jpg_healing_status,737.jpg,Not Healed,surgwound
+1007.jpg_healing_status,1007.jpg,Healed,surgwound
+145.jpg_healing_status,145.jpg,Not Healed,surgwound
+999.jpg_healing_status,999.jpg,Not Healed,surgwound
+642.jpg_healing_status,642.jpg,Healed,surgwound
+208.jpg_healing_status,208.jpg,Healed,surgwound
+8.jpg_healing_status,8.jpg,Healed,surgwound
+1008.jpg_healing_status,1008.jpg,Healed,surgwound
+233.jpg_healing_status,233.jpg,Not Healed,surgwound
+398.jpg_healing_status,398.jpg,Not Healed,surgwound
+735.jpg_healing_status,735.jpg,Healed,surgwound
+817.jpg_healing_status,817.jpg,Healed,surgwound
+336.jpg_healing_status,336.jpg,Healed,surgwound
+611.jpg_healing_status,611.jpg,Healed,surgwound
+827.jpg_healing_status,827.jpg,Healed,surgwound
+652.jpg_healing_status,652.jpg,Not Healed,surgwound
+56.jpg_healing_status,56.jpg,Healed,surgwound
+317.jpg_healing_status,317.jpg,Not Healed,surgwound
+294.jpg_healing_status,294.jpg,Healed,surgwound
+896.jpg_healing_status,896.jpg,Not Healed,surgwound
+238.jpg_healing_status,238.jpg,Healed,surgwound
+534.jpg_healing_status,534.jpg,Healed,surgwound
+264.jpg_healing_status,264.jpg,Healed,surgwound
+987.jpg_healing_status,987.jpg,Healed,surgwound
+776.jpg_healing_status,776.jpg,Healed,surgwound
+814.jpg_healing_status,814.jpg,Healed,surgwound
+154.jpg_healing_status,154.jpg,Healed,surgwound
+423.jpg_healing_status,423.jpg,Not Healed,surgwound
+195.jpg_healing_status,195.jpg,Healed,surgwound
+904.jpg_healing_status,904.jpg,Not Healed,surgwound
+828.jpg_healing_status,828.jpg,Healed,surgwound
+455.jpg_healing_status,455.jpg,Not Healed,surgwound
+80.jpg_healing_status,80.jpg,Healed,surgwound
+918.jpg_healing_status,918.jpg,Not Healed,surgwound
+879.jpg_healing_status,879.jpg,Not Healed,surgwound
+108.jpg_healing_status,108.jpg,Healed,surgwound
+91.jpg_healing_status,91.jpg,Healed,surgwound
+898.jpg_healing_status,898.jpg,Healed,surgwound
+275.jpg_healing_status,275.jpg,Healed,surgwound
+489.jpg_healing_status,489.jpg,Healed,surgwound
+978.jpg_healing_status,978.jpg,Not Healed,surgwound
+169.jpg_healing_status,169.jpg,Not Healed,surgwound
+10.jpg_healing_status,10.jpg,Healed,surgwound
+59.jpg_healing_status,59.jpg,Healed,surgwound
+292.jpg_healing_status,292.jpg,Not Healed,surgwound
+643.jpg_healing_status,643.jpg,Not Healed,surgwound
+1009.jpg_healing_status,1009.jpg,Healed,surgwound
+950.jpg_healing_status,950.jpg,Not Healed,surgwound
+120.jpg_healing_status,120.jpg,Healed,surgwound
+175.jpg_healing_status,175.jpg,Healed,surgwound
+29.jpg_healing_status,29.jpg,Healed,surgwound
+316.jpg_healing_status,316.jpg,Healed,surgwound
+889.jpg_healing_status,889.jpg,Not Healed,surgwound
+862.jpg_healing_status,862.jpg,Healed,surgwound
+682.jpg_healing_status,682.jpg,Healed,surgwound
+92.jpg_healing_status,92.jpg,Healed,surgwound
+318.jpg_healing_status,318.jpg,Healed,surgwound
+456.jpg_healing_status,456.jpg,Not Healed,surgwound
+670.jpg_healing_status,670.jpg,Healed,surgwound
+646.jpg_healing_status,646.jpg,Not Healed,surgwound
+911.jpg_healing_status,911.jpg,Not Healed,surgwound
+147.jpg_healing_status,147.jpg,Healed,surgwound
+226.jpg_healing_status,226.jpg,Healed,surgwound
+529.jpg_healing_status,529.jpg,Not Healed,surgwound
+680.jpg_healing_status,680.jpg,Healed,surgwound
+502.jpg_healing_status,502.jpg,Healed,surgwound
+848.jpg_healing_status,848.jpg,Healed,surgwound
+618.jpg_healing_status,618.jpg,Not Healed,surgwound
+995.jpg_healing_status,995.jpg,Not Healed,surgwound
+713.jpg_healing_status,713.jpg,Healed,surgwound
+571.jpg_healing_status,571.jpg,Healed,surgwound
+176.jpg_healing_status,176.jpg,Healed,surgwound
+78.jpg_healing_status,78.jpg,Healed,surgwound
+617.jpg_healing_status,617.jpg,Healed,surgwound
+295.jpg_healing_status,295.jpg,Healed,surgwound
+850.jpg_healing_status,850.jpg,Healed,surgwound
+630.jpg_healing_status,630.jpg,Not Healed,surgwound
+559.jpg_healing_status,559.jpg,Not Healed,surgwound
+998.jpg_healing_status,998.jpg,Not Healed,surgwound
+359.jpg_healing_status,359.jpg,Healed,surgwound
+509.jpg_healing_status,509.jpg,Not Healed,surgwound
+288.jpg_healing_status,288.jpg,Healed,surgwound
+838.jpg_healing_status,838.jpg,Healed,surgwound
+812.jpg_healing_status,812.jpg,Healed,surgwound
+247.jpg_healing_status,247.jpg,Not Healed,surgwound
+989.jpg_healing_status,989.jpg,Not Healed,surgwound
+704.jpg_healing_status,704.jpg,Not Healed,surgwound
+48.jpg_healing_status,48.jpg,Healed,surgwound
+416.jpg_healing_status,416.jpg,Not Healed,surgwound
+14.jpg_healing_status,14.jpg,Healed,surgwound
+199.jpg_healing_status,199.jpg,Not Healed,surgwound
+126.jpg_healing_status,126.jpg,Healed,surgwound
+936.jpg_healing_status,936.jpg,Not Healed,surgwound
+469.jpg_healing_status,469.jpg,Healed,surgwound
+519.jpg_healing_status,519.jpg,Healed,surgwound
+887.jpg_healing_status,887.jpg,Healed,surgwound
+720.jpg_healing_status,720.jpg,Healed,surgwound
+739.jpg_healing_status,739.jpg,Not Healed,surgwound
+926.jpg_healing_status,926.jpg,Healed,surgwound
+892.jpg_healing_status,892.jpg,Not Healed,surgwound
+640.jpg_healing_status,640.jpg,Healed,surgwound
+347.jpg_healing_status,347.jpg,Not Healed,surgwound
+610.jpg_healing_status,610.jpg,Healed,surgwound
+159.jpg_healing_status,159.jpg,Not Healed,surgwound
+57.jpg_healing_status,57.jpg,Healed,surgwound
+323.jpg_healing_status,323.jpg,Healed,surgwound
+510.jpg_healing_status,510.jpg,Healed,surgwound
+410.jpg_healing_status,410.jpg,Not Healed,surgwound
+902.jpg_healing_status,902.jpg,Not Healed,surgwound
+846.jpg_healing_status,846.jpg,Healed,surgwound
+584.jpg_healing_status,584.jpg,Healed,surgwound
+773.jpg_healing_status,773.jpg,Not Healed,surgwound
+622.jpg_healing_status,622.jpg,Not Healed,surgwound
+460.jpg_healing_status,460.jpg,Healed,surgwound
+357.jpg_healing_status,357.jpg,Healed,surgwound
+160.jpg_healing_status,160.jpg,Healed,surgwound
+184.jpg_healing_status,184.jpg,Not Healed,surgwound
+639.jpg_healing_status,639.jpg,Not Healed,surgwound
+389.jpg_healing_status,389.jpg,Healed,surgwound
+689.jpg_healing_status,689.jpg,Not Healed,surgwound
+5.jpg_healing_status,5.jpg,Healed,surgwound
+211.jpg_healing_status,211.jpg,Not Healed,surgwound
+796.jpg_healing_status,796.jpg,Not Healed,surgwound
+85.jpg_healing_status,85.jpg,Healed,surgwound
+360.jpg_healing_status,360.jpg,Not Healed,surgwound
+556.jpg_healing_status,556.jpg,Not Healed,surgwound
+955.jpg_healing_status,955.jpg,Not Healed,surgwound
+325.jpg_healing_status,325.jpg,Healed,surgwound
+186.jpg_healing_status,186.jpg,Healed,surgwound
+278.jpg_healing_status,278.jpg,Not Healed,surgwound
+931.jpg_healing_status,931.jpg,Not Healed,surgwound
+794.jpg_healing_status,794.jpg,Healed,surgwound
+650.jpg_healing_status,650.jpg,Healed,surgwound
+574.jpg_healing_status,574.jpg,Healed,surgwound
+863.jpg_healing_status,863.jpg,Not Healed,surgwound
+399.jpg_healing_status,399.jpg,Healed,surgwound
+913.jpg_healing_status,913.jpg,Not Healed,surgwound
+658.jpg_healing_status,658.jpg,Not Healed,surgwound
+940.jpg_healing_status,940.jpg,Healed,surgwound
+131.jpg_healing_status,131.jpg,Healed,surgwound
+959.jpg_healing_status,959.jpg,Healed,surgwound
+258.jpg_healing_status,258.jpg,Healed,surgwound
+784.jpg_healing_status,784.jpg,Healed,surgwound
+122.jpg_healing_status,122.jpg,Healed,surgwound
+531.jpg_healing_status,531.jpg,Healed,surgwound
+266.jpg_healing_status,266.jpg,Healed,surgwound
+595.jpg_healing_status,595.jpg,Healed,surgwound
+1000.jpg_healing_status,1000.jpg,Not Healed,surgwound
+605.jpg_healing_status,605.jpg,Not Healed,surgwound
+802.jpg_healing_status,802.jpg,Healed,surgwound
+554.jpg_healing_status,554.jpg,Not Healed,surgwound
+24.jpg_healing_status,24.jpg,Healed,surgwound
+172.jpg_healing_status,172.jpg,Not Healed,surgwound
+374.jpg_healing_status,374.jpg,Not Healed,surgwound
+191.jpg_healing_status,191.jpg,Healed,surgwound
+434.jpg_healing_status,434.jpg,Not Healed,surgwound
+711.jpg_healing_status,711.jpg,Healed,surgwound
+895.jpg_healing_status,895.jpg,Not Healed,surgwound
+1001.jpg_healing_status,1001.jpg,Healed,surgwound
+654.jpg_healing_status,654.jpg,Not Healed,surgwound
+921.jpg_healing_status,921.jpg,Healed,surgwound
+227.jpg_healing_status,227.jpg,Healed,surgwound
+488.jpg_healing_status,488.jpg,Healed,surgwound
+536.jpg_healing_status,536.jpg,Not Healed,surgwound
+171.jpg_healing_status,171.jpg,Not Healed,surgwound
+164.jpg_healing_status,164.jpg,Not Healed,surgwound
+210.jpg_healing_status,210.jpg,Healed,surgwound
+274.jpg_healing_status,274.jpg,Healed,surgwound
+953.jpg_healing_status,953.jpg,Not Healed,surgwound
+929.jpg_healing_status,929.jpg,Not Healed,surgwound
+43.jpg_healing_status,43.jpg,Not Healed,surgwound
+356.jpg_healing_status,356.jpg,Healed,surgwound
+867.jpg_healing_status,867.jpg,Not Healed,surgwound
+55.jpg_healing_status,55.jpg,Healed,surgwound
+462.jpg_healing_status,462.jpg,Healed,surgwound
+144.jpg_healing_status,144.jpg,Not Healed,surgwound
+958.jpg_healing_status,958.jpg,Not Healed,surgwound
+60.jpg_healing_status,60.jpg,Healed,surgwound
+962.jpg_healing_status,962.jpg,Not Healed,surgwound
+966.jpg_healing_status,966.jpg,Not Healed,surgwound
+685.jpg_healing_status,685.jpg,Not Healed,surgwound
+11.jpg_healing_status,11.jpg,Healed,surgwound
+888.jpg_healing_status,888.jpg,Healed,surgwound
+730.jpg_healing_status,730.jpg,Not Healed,surgwound
+492.jpg_healing_status,492.jpg,Not Healed,surgwound
+38.jpg_healing_status,38.jpg,Not Healed,surgwound
+849.jpg_healing_status,849.jpg,Healed,surgwound
+598.jpg_healing_status,598.jpg,Not Healed,surgwound
+504.jpg_healing_status,504.jpg,Healed,surgwound
+215.jpg_healing_status,215.jpg,Not Healed,surgwound
+587.jpg_healing_status,587.jpg,Healed,surgwound
+102.jpg_healing_status,102.jpg,Healed,surgwound
+547.jpg_healing_status,547.jpg,Healed,surgwound
+138.jpg_healing_status,138.jpg,Healed,surgwound
+858.jpg_healing_status,858.jpg,Healed,surgwound
+919.jpg_healing_status,919.jpg,Not Healed,surgwound
+969.jpg_healing_status,969.jpg,Not Healed,surgwound
+774.jpg_healing_status,774.jpg,Healed,surgwound
+922.jpg_healing_status,922.jpg,Not Healed,surgwound
+648.jpg_healing_status,648.jpg,Healed,surgwound
+764.jpg_healing_status,764.jpg,Healed,surgwound
+136.jpg_healing_status,136.jpg,Healed,surgwound
+116.jpg_healing_status,116.jpg,Not Healed,surgwound
+192.jpg_healing_status,192.jpg,Not Healed,surgwound
+581.jpg_healing_status,581.jpg,Not Healed,surgwound
+429.jpg_healing_status,429.jpg,Healed,surgwound
+310.jpg_healing_status,310.jpg,Healed,surgwound
+260.jpg_healing_status,260.jpg,Healed,surgwound
+296.jpg_healing_status,296.jpg,Healed,surgwound
+900.jpg_healing_status,900.jpg,Healed,surgwound
+407.jpg_healing_status,407.jpg,Healed,surgwound
+540.jpg_healing_status,540.jpg,Healed,surgwound
+656.jpg_healing_status,656.jpg,Not Healed,surgwound
+482.jpg_healing_status,482.jpg,Healed,surgwound
+551.jpg_healing_status,551.jpg,Not Healed,surgwound
+137.jpg_healing_status,137.jpg,Healed,surgwound
+106.jpg_healing_status,106.jpg,Healed,surgwound
+825.jpg_healing_status,825.jpg,Not Healed,surgwound
+692.jpg_healing_status,692.jpg,Not Healed,surgwound
+629.jpg_healing_status,629.jpg,Healed,surgwound
+338.jpg_healing_status,338.jpg,Healed,surgwound
+130.jpg_healing_status,130.jpg,Healed,surgwound
+36.jpg_healing_status,36.jpg,Healed,surgwound
+608.jpg_healing_status,608.jpg,Not Healed,surgwound
+874.jpg_healing_status,874.jpg,Not Healed,surgwound
+123.jpg_healing_status,123.jpg,Healed,surgwound
+506.jpg_healing_status,506.jpg,Healed,surgwound
+628.jpg_healing_status,628.jpg,Healed,surgwound
+277.jpg_healing_status,277.jpg,Healed,surgwound
+993.jpg_healing_status,993.jpg,Healed,surgwound
+322.jpg_healing_status,322.jpg,Healed,surgwound
+793.jpg_healing_status,793.jpg,Not Healed,surgwound
+35.jpg_healing_status,35.jpg,Healed,surgwound
+6.jpg_healing_status,6.jpg,Not Healed,surgwound
+485.jpg_healing_status,485.jpg,Healed,surgwound
+758.jpg_healing_status,758.jpg,Healed,surgwound
+733.jpg_healing_status,733.jpg,Healed,surgwound
+255.jpg_healing_status,255.jpg,Not Healed,surgwound
+448.jpg_healing_status,448.jpg,Healed,surgwound
+631.jpg_healing_status,631.jpg,Healed,surgwound
+97.jpg_healing_status,97.jpg,Healed,surgwound
+688.jpg_healing_status,688.jpg,Healed,surgwound
+128.jpg_healing_status,128.jpg,Healed,surgwound
+53.jpg_healing_status,53.jpg,Healed,surgwound
+293.jpg_healing_status,293.jpg,Healed,surgwound
+852.jpg_healing_status,852.jpg,Healed,surgwound
+433.jpg_healing_status,433.jpg,Healed,surgwound
+569.jpg_healing_status,569.jpg,Not Healed,surgwound
+703.jpg_healing_status,703.jpg,Not Healed,surgwound
+1002.jpg_healing_status,1002.jpg,Not Healed,surgwound
+487.jpg_healing_status,487.jpg,Healed,surgwound
+594.jpg_healing_status,594.jpg,Healed,surgwound
+541.jpg_healing_status,541.jpg,Healed,surgwound
+150.jpg_healing_status,150.jpg,Not Healed,surgwound
+763.jpg_healing_status,763.jpg,Healed,surgwound
+230.jpg_healing_status,230.jpg,Healed,surgwound
+245.jpg_healing_status,245.jpg,Not Healed,surgwound
+166.jpg_healing_status,166.jpg,Not Healed,surgwound
+133.jpg_healing_status,133.jpg,Healed,surgwound
+684.jpg_healing_status,684.jpg,Not Healed,surgwound
+250.jpg_healing_status,250.jpg,Healed,surgwound
+563.jpg_healing_status,563.jpg,Healed,surgwound
+808.jpg_healing_status,808.jpg,Healed,surgwound
+355.jpg_healing_status,355.jpg,Healed,surgwound
+681.jpg_healing_status,681.jpg,Healed,surgwound
+967.jpg_healing_status,967.jpg,Not Healed,surgwound
+924.jpg_healing_status,924.jpg,Not Healed,surgwound
+427.jpg_healing_status,427.jpg,Not Healed,surgwound
+406.jpg_healing_status,406.jpg,Not Healed,surgwound
+770.jpg_healing_status,770.jpg,Healed,surgwound
+515.jpg_healing_status,515.jpg,Not Healed,surgwound
+740.jpg_healing_status,740.jpg,Not Healed,surgwound
+464.jpg_healing_status,464.jpg,Not Healed,surgwound
+783.jpg_healing_status,783.jpg,Healed,surgwound
+668.jpg_healing_status,668.jpg,Healed,surgwound
+795.jpg_healing_status,795.jpg,Healed,surgwound
+882.jpg_healing_status,882.jpg,Not Healed,surgwound
+89.jpg_healing_status,89.jpg,Healed,surgwound
+285.jpg_healing_status,285.jpg,Not Healed,surgwound
+339.jpg_healing_status,339.jpg,Not Healed,surgwound
+103.jpg_healing_status,103.jpg,Healed,surgwound
+280.jpg_healing_status,280.jpg,Not Healed,surgwound
+512.jpg_healing_status,512.jpg,Healed,surgwound
+615.jpg_healing_status,615.jpg,Healed,surgwound
+467.jpg_healing_status,467.jpg,Healed,surgwound
+845.jpg_healing_status,845.jpg,Not Healed,surgwound
+19.jpg_healing_status,19.jpg,Healed,surgwound
+88.jpg_healing_status,88.jpg,Not Healed,surgwound
+565.jpg_healing_status,565.jpg,Healed,surgwound
+881.jpg_healing_status,881.jpg,Healed,surgwound
+813.jpg_healing_status,813.jpg,Healed,surgwound
+337.jpg_healing_status,337.jpg,Not Healed,surgwound
+132.jpg_healing_status,132.jpg,Not Healed,surgwound
+271.jpg_healing_status,271.jpg,Not Healed,surgwound
+872.jpg_healing_status,872.jpg,Healed,surgwound
+916.jpg_healing_status,916.jpg,Not Healed,surgwound
+707.jpg_healing_status,707.jpg,Healed,surgwound
+449.jpg_healing_status,449.jpg,Healed,surgwound
+961.jpg_healing_status,961.jpg,Not Healed,surgwound
+970.jpg_healing_status,970.jpg,Healed,surgwound
+897.jpg_healing_status,897.jpg,Not Healed,surgwound
+83.jpg_healing_status,83.jpg,Healed,surgwound
+694.jpg_healing_status,694.jpg,Healed,surgwound
+331.jpg_healing_status,331.jpg,Not Healed,surgwound
+927.jpg_healing_status,927.jpg,Healed,surgwound
+555.jpg_healing_status,555.jpg,Healed,surgwound
+468.jpg_healing_status,468.jpg,Healed,surgwound
+996.jpg_healing_status,996.jpg,Not Healed,surgwound
+365.jpg_healing_status,365.jpg,Healed,surgwound
+939.jpg_healing_status,939.jpg,Not Healed,surgwound
+891.jpg_healing_status,891.jpg,Not Healed,surgwound
+33.jpg_healing_status,33.jpg,Healed,surgwound
+61.jpg_healing_status,61.jpg,Healed,surgwound
+118.jpg_healing_status,118.jpg,Healed,surgwound
+101.jpg_healing_status,101.jpg,Healed,surgwound
+420.jpg_healing_status,420.jpg,Not Healed,surgwound
+39.jpg_healing_status,39.jpg,Healed,surgwound
+187.jpg_healing_status,187.jpg,Healed,surgwound
+0.jpg_healing_status,0.jpg,Not Healed,surgwound
+370.jpg_healing_status,370.jpg,Healed,surgwound
+964.jpg_healing_status,964.jpg,Not Healed,surgwound
+49.jpg_healing_status,49.jpg,Healed,surgwound
+857.jpg_healing_status,857.jpg,Healed,surgwound
+26.jpg_healing_status,26.jpg,Healed,surgwound
+21.jpg_healing_status,21.jpg,Healed,surgwound
+463.jpg_healing_status,463.jpg,Not Healed,surgwound
+415.jpg_healing_status,415.jpg,Healed,surgwound
+408.jpg_healing_status,408.jpg,Not Healed,surgwound
+42.jpg_healing_status,42.jpg,Healed,surgwound
+702.jpg_healing_status,702.jpg,Healed,surgwound
+513.jpg_healing_status,513.jpg,Healed,surgwound
+117.jpg_healing_status,117.jpg,Healed,surgwound
+527.jpg_healing_status,527.jpg,Healed,surgwound
+696.jpg_healing_status,696.jpg,Healed,surgwound
+153.jpg_healing_status,153.jpg,Not Healed,surgwound
+585.jpg_healing_status,585.jpg,Healed,surgwound
+312.jpg_healing_status,312.jpg,Not Healed,surgwound
+16.jpg_healing_status,16.jpg,Healed,surgwound
+71.jpg_healing_status,71.jpg,Healed,surgwound
+743.jpg_healing_status,743.jpg,Healed,surgwound
+665.jpg_healing_status,665.jpg,Not Healed,surgwound
+394.jpg_healing_status,394.jpg,Healed,surgwound
+51.jpg_healing_status,51.jpg,Healed,surgwound
+723.jpg_healing_status,723.jpg,Not Healed,surgwound
+174.jpg_healing_status,174.jpg,Not Healed,surgwound
+34.jpg_healing_status,34.jpg,Healed,surgwound
+156.jpg_healing_status,156.jpg,Healed,surgwound
+876.jpg_healing_status,876.jpg,Healed,surgwound
+667.jpg_healing_status,667.jpg,Healed,surgwound
+141.jpg_healing_status,141.jpg,Not Healed,surgwound
+546.jpg_healing_status,546.jpg,Healed,surgwound
+493.jpg_healing_status,493.jpg,Not Healed,surgwound
+803.jpg_healing_status,803.jpg,Healed,surgwound
+52.jpg_healing_status,52.jpg,Healed,surgwound
+956.jpg_healing_status,956.jpg,Not Healed,surgwound
+938.jpg_healing_status,938.jpg,Not Healed,surgwound
+789.jpg_healing_status,789.jpg,Healed,surgwound
+906.jpg_healing_status,906.jpg,Not Healed,surgwound
+472.jpg_healing_status,472.jpg,Healed,surgwound
+712.jpg_healing_status,712.jpg,Healed,surgwound
+386.jpg_healing_status,386.jpg,Not Healed,surgwound
+994.jpg_healing_status,994.jpg,Not Healed,surgwound
+593.jpg_healing_status,593.jpg,Healed,surgwound
+760.jpg_healing_status,760.jpg,Healed,surgwound
+762.jpg_healing_status,762.jpg,Not Healed,surgwound
+135.jpg_healing_status,135.jpg,Healed,surgwound
+941.jpg_healing_status,941.jpg,Not Healed,surgwound
+835.jpg_healing_status,835.jpg,Healed,surgwound
+363.jpg_healing_status,363.jpg,Not Healed,surgwound
+375.jpg_healing_status,375.jpg,Not Healed,surgwound
+526.jpg_healing_status,526.jpg,Not Healed,surgwound
+661.jpg_healing_status,661.jpg,Not Healed,surgwound
+105.jpg_healing_status,105.jpg,Healed,surgwound
+412.jpg_healing_status,412.jpg,Healed,surgwound
+37.jpg_healing_status,37.jpg,Healed,surgwound
+583.jpg_healing_status,583.jpg,Healed,surgwound
+946.jpg_healing_status,946.jpg,Not Healed,surgwound
+840.jpg_healing_status,840.jpg,Healed,surgwound
+893.jpg_healing_status,893.jpg,Healed,surgwound
+771.jpg_healing_status,771.jpg,Not Healed,surgwound
+107.jpg_healing_status,107.jpg,Healed,surgwound
+2.jpg_healing_status,2.jpg,Not Healed,surgwound
+443.jpg_healing_status,443.jpg,Not Healed,surgwound
+479.jpg_healing_status,479.jpg,Not Healed,surgwound
+1.jpg_healing_status,1.jpg,Healed,surgwound
+1005.jpg_healing_status,1005.jpg,Healed,surgwound
+112.jpg_healing_status,112.jpg,Healed,surgwound
+12.jpg_healing_status,12.jpg,Not Healed,surgwound
+140.jpg_healing_status,140.jpg,Not Healed,surgwound
+149.jpg_healing_status,149.jpg,Not Healed,surgwound
+157.jpg_healing_status,157.jpg,Not Healed,surgwound
+163.jpg_healing_status,163.jpg,Healed,surgwound
+183.jpg_healing_status,183.jpg,Not Healed,surgwound
+190.jpg_healing_status,190.jpg,Not Healed,surgwound
+20.jpg_healing_status,20.jpg,Healed,surgwound
+206.jpg_healing_status,206.jpg,Healed,surgwound
+207.jpg_healing_status,207.jpg,Healed,surgwound
+216.jpg_healing_status,216.jpg,Not Healed,surgwound
+284.jpg_healing_status,284.jpg,Healed,surgwound
+287.jpg_healing_status,287.jpg,Healed,surgwound
+302.jpg_healing_status,302.jpg,Healed,surgwound
+314.jpg_healing_status,314.jpg,Not Healed,surgwound
+320.jpg_healing_status,320.jpg,Not Healed,surgwound
+342.jpg_healing_status,342.jpg,Healed,surgwound
+378.jpg_healing_status,378.jpg,Not Healed,surgwound
+379.jpg_healing_status,379.jpg,Healed,surgwound
+387.jpg_healing_status,387.jpg,Not Healed,surgwound
+402.jpg_healing_status,402.jpg,Healed,surgwound
+404.jpg_healing_status,404.jpg,Healed,surgwound
+422.jpg_healing_status,422.jpg,Not Healed,surgwound
+425.jpg_healing_status,425.jpg,Healed,surgwound
+430.jpg_healing_status,430.jpg,Healed,surgwound
+446.jpg_healing_status,446.jpg,Healed,surgwound
+47.jpg_healing_status,47.jpg,Not Healed,surgwound
+480.jpg_healing_status,480.jpg,Healed,surgwound
+50.jpg_healing_status,50.jpg,Not Healed,surgwound
+503.jpg_healing_status,503.jpg,Healed,surgwound
+516.jpg_healing_status,516.jpg,Healed,surgwound
+517.jpg_healing_status,517.jpg,Healed,surgwound
+532.jpg_healing_status,532.jpg,Not Healed,surgwound
+550.jpg_healing_status,550.jpg,Not Healed,surgwound
+568.jpg_healing_status,568.jpg,Healed,surgwound
+597.jpg_healing_status,597.jpg,Healed,surgwound
+627.jpg_healing_status,627.jpg,Not Healed,surgwound
+64.jpg_healing_status,64.jpg,Healed,surgwound
+653.jpg_healing_status,653.jpg,Healed,surgwound
+666.jpg_healing_status,666.jpg,Healed,surgwound
+671.jpg_healing_status,671.jpg,Not Healed,surgwound
+698.jpg_healing_status,698.jpg,Healed,surgwound
+70.jpg_healing_status,70.jpg,Healed,surgwound
+715.jpg_healing_status,715.jpg,Not Healed,surgwound
+725.jpg_healing_status,725.jpg,Healed,surgwound
+731.jpg_healing_status,731.jpg,Healed,surgwound
+736.jpg_healing_status,736.jpg,Not Healed,surgwound
+750.jpg_healing_status,750.jpg,Healed,surgwound
+753.jpg_healing_status,753.jpg,Healed,surgwound
+755.jpg_healing_status,755.jpg,Not Healed,surgwound
+761.jpg_healing_status,761.jpg,Not Healed,surgwound
+797.jpg_healing_status,797.jpg,Healed,surgwound
+798.jpg_healing_status,798.jpg,Healed,surgwound
+804.jpg_healing_status,804.jpg,Not Healed,surgwound
+810.jpg_healing_status,810.jpg,Not Healed,surgwound
+82.jpg_healing_status,82.jpg,Healed,surgwound
+837.jpg_healing_status,837.jpg,Healed,surgwound
+84.jpg_healing_status,84.jpg,Healed,surgwound
+890.jpg_healing_status,890.jpg,Healed,surgwound
+94.jpg_healing_status,94.jpg,Healed,surgwound
+945.jpg_healing_status,945.jpg,Healed,surgwound
+95.jpg_healing_status,95.jpg,Not Healed,surgwound
+971.jpg_healing_status,971.jpg,Not Healed,surgwound
+976.jpg_healing_status,976.jpg,Healed,surgwound
+979.jpg_healing_status,979.jpg,Healed,surgwound
+988.jpg_healing_status,988.jpg,Not Healed,surgwound
