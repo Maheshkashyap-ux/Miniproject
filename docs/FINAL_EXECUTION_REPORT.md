@@ -102,3 +102,46 @@ Python 3.11.9 on Windows. CPU-only PyTorch 2.15.0+cpu. CUDA unavailable.
 - CO2 TXT label class meanings require source verification.
 - Trained ResNet-18 and U-Net best/final checkpoints exist locally; neither has clinical validation.
 - No webcam hardware integration or trained inference UI exists yet.
+
+## Stage 10 update
+
+### Repository and hardware
+
+- Stage 10 work resumed in the existing notebook: `notebooks/stage10_colab_segmentation_training.ipynb`.
+- The notebook has Drive mounting, dataset validation, grouped splitting, GPU/CPU setup, validation-Dice checkpoint selection, early stopping, independent test evaluation, and Colab downloads.
+- Local verification environment: Python 3.11.9, PyTorch 2.15.0+cpu, CUDA unavailable.
+- GPU Colab training has not been executed, so no Stage 10 checkpoint or GPU result is claimed.
+
+### Verified independent segmentation metrics
+
+- Existing 128 px U-Net baseline: per-record Dice 40.9050%, IoU 28.5448%, pixel Dice 45.6992%.
+- Stage 9 CPU continuation: per-record Dice 49.0364%, IoU 35.3658%, pixel Dice 53.5323%.
+- Lower Limb candidate: 363 test records, Dice 49.0897%, IoU 35.4255%.
+- CO2Wounds candidate: 3 test records, Dice 42.5919%, IoU 28.1458%.
+- The 90% desired target and 95% stretch target were not reached.
+
+### Verified classification metrics
+
+- ResNet-18 Lower Limb wound-versus-healthy test: 852 records.
+- Accuracy 98.7089%, macro F1 98.6905%, ROC-AUC 99.7292%.
+- Confusion matrix: `[[471, 4], [7, 370]]`.
+- CO2Wounds has no genuine category manifest and was not classified.
+- SurgWound is restricted to separate Healing Status and verified attribute tasks.
+
+### Dataset integration
+
+- Lower Limb V3: segmentation plus wound-versus-healthy classification.
+- CO2Wounds: segmentation only, using 52 binary-compatible masks.
+- SurgWound: Healing Status attribute prediction only, with no segmentation masks or longitudinal identifiers.
+- Unified inference was updated to load baseline or metadata-described segmentation candidates through an architecture-aware model factory.
+
+### Tests and public reports
+
+- Final test suite: 47 passed.
+- Stage 10 reports:
+  - `reports/stage10/stage10_execution_report.md`
+  - `reports/stage10/stage10_segmentation_metrics.json`
+  - `reports/stage10/stage10_classification_metrics.json`
+  - `reports/stage10/stage10_dataset_integration_report.md`
+  - `reports/stage10/stage10_model_comparison.md`
+  - `reports/stage10/stage10_model_readiness.json`

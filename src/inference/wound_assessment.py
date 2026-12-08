@@ -11,7 +11,7 @@ import torch
 from PIL import Image
 
 from src.classification.wound_classifier import WoundClassifier
-from src.segmentation.unet import UNet
+from src.segmentation.model_factory import build_segmentation_model
 
 
 class WoundAssessmentService:
@@ -23,7 +23,8 @@ class WoundAssessmentService:
     ):
         self.device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
         self.classifier = WoundClassifier(num_classes=2, pretrained=False).to(self.device)
-        self.segmenter = UNet(in_channels=3, out_channels=1, base_channels=8).to(self.device)
+        self.segmenter = build_segmentation_model({"architecture": "baseline"}).to(self.device)
+        self.segmenter_image_size = 128
 
         self.classifier_loaded = False
         self.segmenter_loaded = False
@@ -42,6 +43,14 @@ class WoundAssessmentService:
         if isinstance(model, WoundClassifier):
             self.classifier_loaded = True
         else:
+            config = payload.get("config") or {}
+            architecture = config.get("architecture", "baseline")
+            if architecture != "baseline":
+                configured_model = build_segmentation_model(config).to(self.device)
+                configured_model.load_state_dict(payload["model_state"])
+                configured_model.eval()
+                self.segmenter = configured_model
+            self.segmenter_image_size = int(config.get("image_size", 128))
             self.segmenter_loaded = True
 
     def assess(self, image_path: str | Path) -> dict:
@@ -87,7 +96,7 @@ class WoundAssessmentService:
         if not self.segmenter_loaded:
             result["warnings"].append("Segmentation checkpoint unavailable; no mask returned")
         else:
-            resized = rgb.resize((128, 128), Image.Resampling.BILINEAR)
+            resized = rgb.resize((self.segmenter_image_size, self.segmenter_image_size), Image.Resampling.BILINEAR)
             array = np.asarray(resized, dtype=np.float32) / 255.0
             tensor = torch.from_numpy(array).permute(2, 0, 1).unsqueeze(0).to(self.device)
             with torch.no_grad():

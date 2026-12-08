@@ -1,0 +1,26 @@
+{
+  "stage": 10,
+  "gpu_training_ready": true,
+  "gpu_training_completed": false,
+  "colab_notebook": "notebooks/stage10_colab_segmentation_training.ipynb",
+  "colab_notebook_executed": false,
+  "segmentation": {
+    "readiness": "not_clinically_ready",
+    "baseline_test_dice": 0.409050139838942,
+    "stage9_candidate_test_dice": 0.49036448864099036,
+    "target_reached": false,
+    "limitations": [
+      "Local execution has no CUDA",
+      "Lower Limb masks are threshold-derived from source grayscale masks",
+      "CO2 test subset has only 3 records",
+      "No patient/wound identifiers are available"
+    ]
+  },
+  "classification": {
+    "readiness": "research_only",
+    "lower_limb_test_accuracy": 0.9870892018779343,
+    "co2wounds": "not_evaluated_no_genuine_labels",
+    "surgwound": "separate_Healing_Status_attribute_task"
+  },
+  "longitudinal": "blocked_no_patient_wound_observation_identifiers"
+}
